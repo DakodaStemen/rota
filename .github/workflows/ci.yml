@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    name: Script syntax checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: bash -n on all shell scripts
+        run: |
+          set -euo pipefail
+          git ls-files '*.sh' | while IFS= read -r f; do
+            bash -n "$f" || { echo "syntax error: $f" >&2; exit 1; }
+          done
+
+      - name: py_compile on all Python scripts
+        run: |
+          set -euo pipefail
+          git ls-files '*.py' | xargs -r python3 -m py_compile
