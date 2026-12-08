@@ -1,11 +1,9 @@
-The verbatim mission brief is at /home/dakoda/.hermes/attachments/Pasted content (5.5 KB). Read it first.
-
 # Rotate OS: shared context for every lane
 
 Device: Anbernic RG Rotate. SoC Unisoc T618 (UMS512 / sharkl5pro). 2x A75 + 6x A55 cores, Mali-G52 GPU. 720x720 swivel touch panel, eMMC + microSD, Marlin3 Lite Wi-Fi/BT.
 Goal: minimal Arch Linux ARM (aarch64) CFW called "Rotate OS". Priorities, in order: (1) game performance, (2) lowest battery drain, (3) games-first swivel UX, (4) optional Waydroid.
 
-Project root: /home/dakoda/Projects/rotate-os (durable; not scratch)
+Project root: the repository checkout (durable; not scratch)
 - docs/research/   research reports (Phase 1)
 - upstream/        cloned upstream repos (read-only references)
 - build/           reproducible image build scripts (Phase 2)

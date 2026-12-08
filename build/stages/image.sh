@@ -4,6 +4,7 @@
 #   p2 bootfs (FAT32): extlinux/extlinux.conf, Image, dtb/sprd/ums512-rg-rotate.dtb, initrd-fw.cpio.gz (stub)
 #   p3 rootfs (ext4)
 # Output: out/image/rotate-os.img (+ .sha256), plus a copy of the SPL (flashed to eMMC boot0 separately).
+# shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 IMG="$OUT/image/rotate-os.img"
 for f in "$OUT/uboot/uboot_dhtb.img" "$OUT/kernel/Image" "$OUT/kernel/ums512-rg-rotate.dtb" "$OUT/rootfs/rootfs.tar.zst" "$OUT/spl/spl_a_open.img"; do

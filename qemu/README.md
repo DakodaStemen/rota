@@ -2,7 +2,7 @@
 
 Boots the **real built Rotate OS SD image** (`build/out/image/rotate-os.img`, root = `/dev/vda3`) under QEMU TCG. The harness creates no filesystem and formats nothing (no loop mounts, no sudo): the image is used through a qcow2 copy-on-write overlay.
 
-    cd /home/dakoda/Projects/rotate-os/qemu && ./smoke-test.sh      # prepares + boots + checks; exit 0 = pass
+    cd qemu && ./smoke-test.sh      # prepares + boots + checks; exit 0 = pass
 
 ## Result of the last run: SMOKE PASS (exit 0)
 Full output: `artifacts/smoke-run.log`; serial transcript `artifacts/serial.log`; guest check `artifacts/guest-check.log`; QEMU log `artifacts/qemu.log`; `artifacts/prepare.log`; screendump `artifacts/screendump-720.png`.

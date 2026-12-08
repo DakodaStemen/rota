@@ -8,7 +8,6 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 IMAGE_FILE="${REPO_ROOT}/build/out/image/rotate-os.img"
-CHECKSUM_FILE="${REPO_ROOT}/build/out/image/SHA256SUMS"
 
 usage() {
     cat >&2 <<EOF
@@ -49,12 +48,14 @@ if [[ ! -f "$IMAGE_FILE" ]]; then
     exit 1
 fi
 
-# Verify checksum if SHA256SUMS is next to the image
-IMG_DIR="$(dirname "$IMAGE_FILE")"
+# Verify the image against the SHA256SUMS the image stage writes next to it (build/stages/image.sh).
+# A missing file or a missing entry is reported, not silently skipped.
+CHECKSUM_FILE="$(dirname "$IMAGE_FILE")/SHA256SUMS"
 IMG_BASE="$(basename "$IMAGE_FILE")"
-if [[ -f "$IMG_DIR/SHA256SUMS" ]]; then
+if [[ -f "$CHECKSUM_FILE" ]]; then
     echo "Verifying image checksum..."
-    EXPECTED_HASH=$(grep "  $IMG_BASE$" "$IMG_DIR/SHA256SUMS" | awk '{print $1}' || true)
+    # exact file-name match (sha256sum text "  name" or binary " *name" form), first entry wins
+    EXPECTED_HASH=$(awk -v f="$IMG_BASE" '$2 == f || $2 == "*" f { print $1; exit }' "$CHECKSUM_FILE")
     if [[ -n "$EXPECTED_HASH" ]]; then
         ACTUAL_HASH=$(sha256sum "$IMAGE_FILE" | awk '{print $1}')
         if [[ "$EXPECTED_HASH" != "$ACTUAL_HASH" ]]; then
@@ -64,7 +65,11 @@ if [[ -f "$IMG_DIR/SHA256SUMS" ]]; then
             exit 1
         fi
         echo "Image checksum OK ($ACTUAL_HASH)"
+    else
+        echo "WARNING: $IMG_BASE has no entry in $CHECKSUM_FILE; image NOT verified." >&2
     fi
+else
+    echo "WARNING: no $CHECKSUM_FILE next to the image; image NOT verified." >&2
 fi
 
 # 3. Check target device exists and is a block device

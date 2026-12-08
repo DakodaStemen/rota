@@ -8,7 +8,7 @@ stage refuses any device that is not `/dev/loop*` backed by its own `.part` file
 ## Commands
 
 ```sh
-cd /home/dakoda/Projects/rotate-os/build
+cd build                 # from the repository root
 ./build.sh              # all stages: spl uboot kernel melonds rootfs image
 ./build.sh kernel       # one stage (or several: ./build.sh uboot image)
 FORCE=1 ./build.sh uboot    # ignore the cache stamp
@@ -69,7 +69,7 @@ armbian/build `6085c92674bd`), `ARCH=arm` on the defconfig and the build pass, `
 `pm_bootcode.bin` (124 B, CM4 boot stub) is generated from the GPL `cp_boot.h` with base618's `build-pm-bootcode.sh`.
 
 ### Kernel recipe as built
-`git archive` of `upstream/linux-mainline-sprd` @ `fedeb60b65…` into `work/kernel-src`, then `patches/kernel/*.patch` applied
+`git archive` of `upstream/linux-mainline-sprd` @ `KERNEL_SHA` in `pins.env` (now `8dd3fac956…`, was `fedeb60b65…` for the results above) into `work/kernel-src`, then `patches/kernel/*.patch` applied
 there (`upstream/` is never edited; the stage still checks it is at the pin and clean), `O=work/kernel-build`,
 `ums512_defconfig` + `kernel/rotate.config` + `kernel/fragments.d/*.config` (merge_config.sh). Patch files are part of the stamp hash.
 The stage fails if any requested symbol does not land in the final `.config`.
@@ -187,7 +187,7 @@ built with MIROKI's flag list (as a reference) would remove most of that; not do
 - The instrumented core, `dsbench` (cross-built, MIT) and the trainer are in the image under `/opt/rotate/pgo` and `/usr/lib/rotate/ds-pgo-train.sh`. Do not use the instrumented core for play.
 
 ### PortMaster (`pins.env`, `stage rootfs`, `rootfs/overlay/usr/share/rotate/portmaster/control.txt`, `usr/lib/rotate/rotate-pm-run`)
-- Pinned **PortMaster-GUI 2026.10.29-1355**, asset `PortMaster.zip`, sha256 `6261911f…ed9643` (matches GitHub's asset digest and the release's `.md5`), cached in `cache/`, unpacked to `/opt/rotate/portmaster/PortMaster`.
+- Pinned **PortMaster-GUI 2026.11.17-0700** (was 2026.10.29-1355 for the Phase 6 build above), asset `PortMaster.zip`, sha256 `d96a921e…a4fef` (matches GitHub's asset digest and the release's `.md5`), cached in `cache/`, unpacked to `/opt/rotate/portmaster/PortMaster`. The stock `control.txt` is byte-identical between the two releases, so the Rotate override keeps the same contract.
   Not the AUR `portmaster-bin` (that is the unrelated Safing firewall).
 - Runtime deps installed (from the PortMaster CFW requirements gist, https://gist.github.com/bmdhacks/f26dbb60dc0ff0b9bc8e043fac8b813b): bash, coreutils, python (lzma import checked in the rootfs),
   squashfs-tools (`mksquashfs 4.7.5`), unzip, zip, rsync, xdelta3, dialog, 7zip, sdl2-compat + image/mixer/ttf. Kernel: `SQUASHFS`(+zlib/xz/zstd/lz4), `BLK_DEV_LOOP`, `INPUT_UINPUT`, `ZRAM` are `=y` in `out/kernel/config`.
