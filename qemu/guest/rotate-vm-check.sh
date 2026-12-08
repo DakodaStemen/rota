@@ -15,9 +15,11 @@ sleep 2
 v=$(/usr/local/bin/rotate-swivel read 2>&1); echo "RV_INFO swivel_read=$v"
 chk "swivel_SW_LID_closed_reads_1" "test '$v' = 1"
 wait
+# wait up to 20 s for a non-loopback interface (virtio_net can come up late under TCG)
+n=0
 # /sys/class/net holds kernel interface names (no whitespace), so ls | grep is safe here
 # shellcheck disable=SC2010
-for _ in 1 2 3 4 5 6 7 8 9 10; do ls /sys/class/net | grep -qv "^lo$" && break; sleep 1; done
+while [ "$n" -lt 20 ]; do ls /sys/class/net | grep -qv "^lo$" && break; sleep 1; n=$((n + 1)); done
 chk "net_virtio" "ls /sys/class/net | grep -qv '^lo$'"
 [ $fail = 0 ] && echo RV_RESULT=PASS || echo RV_RESULT=FAIL
 exit $fail

@@ -54,10 +54,26 @@ CHECKSUM_FILE="$(dirname "$IMAGE_FILE")/SHA256SUMS"
 IMG_BASE="$(basename "$IMAGE_FILE")"
 if [[ -f "$CHECKSUM_FILE" ]]; then
     echo "Verifying image checksum..."
-    # exact file-name match (sha256sum text "  name" or binary " *name" form), first entry wins
-    EXPECTED_HASH=$(awk -v f="$IMG_BASE" '$2 == f || $2 == "*" f { print $1; exit }' "$CHECKSUM_FILE")
+    # sha256sum line format: 64 hex digits, a space, a mode char (' ' text / '*' binary), then the
+    # FULL rest of the line as the file name (may contain spaces). A leading '\' marks an escaped
+    # name (\\ and \n). Compare the whole name exactly; first matching entry wins.
+    EXPECTED_HASH=""
+    SUM_RE='^(\\?)([0-9a-fA-F]{64}) [ *](.*)$'
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        line="${line%$'\r'}"
+        [[ "$line" =~ $SUM_RE ]] || continue
+        name="${BASH_REMATCH[3]}"
+        if [[ -n "${BASH_REMATCH[1]}" ]]; then
+            name="${name//\\\\/$'\x01'}"; name="${name//\\n/$'\n'}"; name="${name//$'\x01'/\\}"
+        fi
+        if [[ "$name" == "$IMG_BASE" ]]; then
+            EXPECTED_HASH="${BASH_REMATCH[2],,}"
+            break
+        fi
+    done < "$CHECKSUM_FILE"
     if [[ -n "$EXPECTED_HASH" ]]; then
-        ACTUAL_HASH=$(sha256sum "$IMAGE_FILE" | awk '{print $1}')
+        # hash via stdin: with a path argument sha256sum prefixes the digest with '\' when the name needs escaping
+        ACTUAL_HASH=$(sha256sum < "$IMAGE_FILE" | awk '{print $1}')
         if [[ "$EXPECTED_HASH" != "$ACTUAL_HASH" ]]; then
             echo "ERROR: Image checksum verification failed!" >&2
             echo "Expected: $EXPECTED_HASH" >&2
