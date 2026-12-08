@@ -61,7 +61,7 @@ if [[ -f "$CHECKSUM_FILE" ]]; then
     # included), then compare that encoded name byte-for-byte with each manifest entry:
     # [\\]<64 hex><space><mode ' ' or '*'><encoded name>. The trailing 'x' keeps any
     # newline at the end of the output from being stripped.
-    OWN_LINE="$(cd -- "$IMG_DIR" && sha256sum -- "$IMG_BASE"; printf x)"
+    OWN_LINE="$(CDPATH='' cd -- "$IMG_DIR" >/dev/null && sha256sum -- "$IMG_BASE"; printf x)"
     OWN_LINE="${OWN_LINE%$'\n'x}"
     SUM_RE='^(\\?)([0-9a-fA-F]{64}) [ *](.*)$'
     [[ "$OWN_LINE" =~ $SUM_RE ]] || { echo "ERROR: cannot parse sha256sum output for $IMG_BASE" >&2; exit 1; }
