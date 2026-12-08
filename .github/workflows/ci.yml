@@ -6,15 +6,23 @@ on:
   pull_request:
     branches: [main]
 
+# Read-only token for every job; nothing here writes to the repo.
 permissions:
   contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   syntax:
     name: Script syntax checks
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: bash -n on all shell scripts
         run: |
@@ -26,4 +34,43 @@ jobs:
       - name: py_compile on all Python scripts
         run: |
           set -euo pipefail
-          git ls-files '*.py' | xargs -r python3 -m py_compile
+          git ls-files '*.py' | PYTHONPYCACHEPREFIX="$RUNNER_TEMP/pyc" xargs -r python3 -m py_compile
+
+      - name: shellcheck (severity warning) on all shell scripts
+        run: |
+          set -euo pipefail
+          # *.sh plus extensionless scripts with a sh/bash shebang (overlay helpers, PortMaster control.txt, git hook)
+          mapfile -t files < <(git ls-files | while IFS= read -r f; do
+            case "$f" in
+              *.sh) echo "$f" ;;
+              *) if [ -f "$f" ] && head -n1 "$f" | grep -qE '^#!.*\b(ba)?sh\b'; then echo "$f"; fi ;;
+            esac
+          done)
+          shellcheck --version
+          echo "checking ${#files[@]} files"
+          shellcheck -S warning "${files[@]}"
+
+  frontend:
+    name: Frontend host build and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends cmake g++ libsdl2-dev libsdl2-ttf-dev zlib1g-dev
+
+      - name: Configure and build
+        run: |
+          cmake -S frontend -B "$RUNNER_TEMP/fe" -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$RUNNER_TEMP/fe" -j"$(nproc)"
+
+      # idle_cpu is a CPU-time threshold (<= 2 ticks in 2 s) that depends on host load; it is
+      # excluded on shared runners and stays in the local gate (qemu/ci.sh). uinput_e2e skips
+      # itself (exit 77) when /dev/uinput is not writable.
+      - name: ctest
+        run: ctest --test-dir "$RUNNER_TEMP/fe" --output-on-failure -E '^idle_cpu$'

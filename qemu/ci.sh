@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Local CI gate (no hosted CI). Runs, in order, and keeps going after a failure so the table is complete:
+# Local CI gate (GitHub Actions only runs the syntax/shellcheck/frontend jobs in .github/workflows/ci.yml). Runs, in order, and keeps going after a failure so the table is complete:
 #   1 build            build/build.sh            (all default stages, incremental via stamps; sudo stages skip when up to date)
 #   2 build:kernel-virt build/build.sh kernel-virt (Rotate kernel for QEMU virt; incremental)
 #   3 frontend ctest   cmake --build + ctest in frontend/build
@@ -14,12 +14,13 @@ HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); A=$HERE/artifacts;
 [ -n "${CI_SKIP:-}" ] && { echo "ci.sh: CI_SKIP set, skipping"; exit 0; }
 STEPS=${CI_STEPS:-"build kvirt ctest smoke rotate selftest"}
 # Test isolation: nothing here may touch the live Hermes board/state.
-export HERMES_KANBAN_HOME=$(TMPDIR=/tmp mktemp -d /tmp/rotate-ci-XXXX); export HERMES_KANBAN_DB=$HERMES_KANBAN_HOME/kanban.db
+HERMES_KANBAN_HOME=$(TMPDIR=/tmp mktemp -d /tmp/rotate-ci-XXXX) || { echo "abort: mktemp failed"; exit 2; }
+export HERMES_KANBAN_HOME; export HERMES_KANBAN_DB=$HERMES_KANBAN_HOME/kanban.db
 case "$HERMES_KANBAN_HOME" in "$HOME"/.hermes*) echo "abort: scratch inside ~/.hermes"; exit 2;; esac
 echo "ci.sh: scratch=$HERMES_KANBAN_HOME board=$HERMES_KANBAN_DB (not the live ~/.hermes/kanban.db)"
 declare -A R S N; ORDER=(); rc=0
 step() { # id title cmd...
-  local id=$1 title=$2; shift 2; ORDER+=("$id"); local log=$A/ci-$id.log t0=$(date +%s)
+  local id=$1 title=$2; shift 2; ORDER+=("$id"); local log=$A/ci-$id.log t0; t0=$(date +%s)
   echo "=== [$id] $title: $*"
   ( "$@" ) >"$log" 2>&1; local r=$?
   S[$id]=$(( $(date +%s)-t0 )); R[$id]=$r; N[$id]=$(summ "$id" "$log" "$r")

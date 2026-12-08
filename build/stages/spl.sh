@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Stage spl: thwonp/ums512_spl (plorpos-cm4 branch, pinned; = crackerjacques armbian + cm4_sec() skipped) -> 4 MiB DHTB 'open' image.
 # Output: out/spl/spl_a_open.img  (flashed ONCE to eMMC boot0 by Dakoda; never part of the SD image)
+# shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 SRC_GIT="$ROOT/upstream/ums512_spl"
 PATCHES=("$B"/patches/spl/*.patch)
@@ -12,5 +13,5 @@ for p in "${PATCHES[@]}"; do say "patch $(basename "$p")"; patch -d "$D" -p1 --n
 ( cd "$D" && CROSS_COMPILE="$CROSS" ./build.sh "$SPL_VARIANT" )
 cp "$D/out/$SPL_VARIANT/spl_a_$SPL_VARIANT.img" "$OUT/spl/"
 python3 -I "$B/lib/check-dhtb.py" "$OUT/spl/spl_a_$SPL_VARIANT.img" 4194304
-( cd "$OUT/spl" && sha256sum spl_a_$SPL_VARIANT.img | tee SHA256SUMS )
+( cd "$OUT/spl" && sha256sum "spl_a_$SPL_VARIANT.img" | tee SHA256SUMS )
 stage_end

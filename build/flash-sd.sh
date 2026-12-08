@@ -8,7 +8,6 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 IMAGE_FILE="${REPO_ROOT}/build/out/image/rotate-os.img"
-CHECKSUM_FILE="${REPO_ROOT}/build/out/image/SHA256SUMS"
 
 usage() {
     cat >&2 <<EOF
@@ -49,14 +48,38 @@ if [[ ! -f "$IMAGE_FILE" ]]; then
     exit 1
 fi
 
-# Verify checksum if SHA256SUMS is next to the image
-IMG_DIR="$(dirname "$IMAGE_FILE")"
-IMG_BASE="$(basename "$IMAGE_FILE")"
-if [[ -f "$IMG_DIR/SHA256SUMS" ]]; then
+# Verify the image against the SHA256SUMS the image stage writes next to it (build/stages/image.sh).
+# A missing file or a missing entry is reported, not silently skipped.
+# Parameter expansion, not $(dirname)/$(basename): command substitution strips trailing newlines.
+if [[ "$IMAGE_FILE" == */* ]]; then IMG_DIR="${IMAGE_FILE%/*}"; else IMG_DIR="."; fi
+[[ -n "$IMG_DIR" ]] || IMG_DIR="/"
+IMG_BASE="${IMAGE_FILE##*/}"
+CHECKSUM_FILE="$IMG_DIR/SHA256SUMS"
+if [[ -f "$CHECKSUM_FILE" ]]; then
     echo "Verifying image checksum..."
-    EXPECTED_HASH=$(grep "  $IMG_BASE$" "$IMG_DIR/SHA256SUMS" | awk '{print $1}' || true)
+    # Do not decode the manifest. Let the same sha256sum encode this image's name (escaping
+    # included), then compare that encoded name byte-for-byte with each manifest entry:
+    # [\\]<64 hex><space><mode ' ' or '*'><encoded name>. The trailing 'x' keeps any
+    # newline at the end of the output from being stripped.
+    OWN_LINE="$(CDPATH='' cd -- "$IMG_DIR" >/dev/null && sha256sum -- "$IMG_BASE"; printf x)"
+    OWN_LINE="${OWN_LINE%$'\n'x}"
+    SUM_RE='^(\\?)([0-9a-fA-F]{64}) [ *](.*)$'
+    [[ "$OWN_LINE" =~ $SUM_RE ]] || { echo "ERROR: cannot parse sha256sum output for $IMG_BASE" >&2; exit 1; }
+    OWN_KEY="${BASH_REMATCH[1]}|${BASH_REMATCH[3]}"
+    EXPECTED_HASH=""
+    while IFS= read -r line || [[ -n "$line" ]]; do
+        # Try the raw line first, then without a CRLF line ending.
+        for cand in "$line" "${line%$'\r'}"; do
+            [[ "$cand" =~ $SUM_RE ]] || continue
+            if [[ "${BASH_REMATCH[1]}|${BASH_REMATCH[3]}" == "$OWN_KEY" ]]; then
+                EXPECTED_HASH="${BASH_REMATCH[2],,}"
+                break 2
+            fi
+        done
+    done < "$CHECKSUM_FILE"
     if [[ -n "$EXPECTED_HASH" ]]; then
-        ACTUAL_HASH=$(sha256sum "$IMAGE_FILE" | awk '{print $1}')
+        # hash via stdin: with a path argument sha256sum prefixes the digest with '\' when the name needs escaping
+        ACTUAL_HASH=$(sha256sum < "$IMAGE_FILE" | awk '{print $1}')
         if [[ "$EXPECTED_HASH" != "$ACTUAL_HASH" ]]; then
             echo "ERROR: Image checksum verification failed!" >&2
             echo "Expected: $EXPECTED_HASH" >&2
@@ -64,7 +87,11 @@ if [[ -f "$IMG_DIR/SHA256SUMS" ]]; then
             exit 1
         fi
         echo "Image checksum OK ($ACTUAL_HASH)"
+    else
+        echo "WARNING: $IMG_BASE has no entry in $CHECKSUM_FILE; image NOT verified." >&2
     fi
+else
+    echo "WARNING: no $CHECKSUM_FILE next to the image; image NOT verified." >&2
 fi
 
 # 3. Check target device exists and is a block device

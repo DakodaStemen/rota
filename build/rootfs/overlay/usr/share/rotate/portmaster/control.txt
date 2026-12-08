@@ -1,11 +1,14 @@
 #!/bin/bash
+# Sourced by PortMaster ports: the plain variables below (CUR_TTY, SDLDB*, ANALOGSTICKS, LOWRES, param_device,
+# sdl_controllerconfig) are read by the sourcing port scripts, and device_info.txt/funcs.txt exist only on the device.
+# shellcheck disable=SC2034,SC1091
 #
 # PortMaster control.txt for Rotate OS on the Anbernic RG Rotate (720x720, no analog sticks).
 # Replaces the stock control.txt before every run (rotate-pm-run copies it in, because a PortMaster self-update
 # restores the stock one).
 #
 # Structure follows PortMaster's own control.txt contract (https://portmaster.games/ and the stock file shipped in
-# PortMaster.zip 2026.10.29-1355: ports `source $controlfolder/control.txt` and expect controlfolder, directory,
+# PortMaster.zip 2026.10.29-1355, unchanged in 2026.11.17-0700: ports `source $controlfolder/control.txt` and expect controlfolder, directory,
 # ESUDO/ESUDOKILL, GPTOKEYB/GPTOKEYB2, get_controls -> DEVICE, param_device, ANALOGSTICKS, LOWRES, sdl_controllerconfig).
 # The per-device get_controls body and the SDL-GUID trick (a one-line gamecontrollerdb, because exporting PortMaster's
 # 470 KB database breaks exec with "Argument list too long") follow thwonp/plorpOS

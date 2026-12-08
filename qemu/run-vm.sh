@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# QEMU option values are comma-separated by design (-machine virt,gic-version=3 ...), not array separators.
+# shellcheck disable=SC2054
 # Boot the Rotate OS userspace test VM (aarch64 virt, TCG, 720x720 virtio-gpu).
 # Usage: run-vm.sh [-k generic|rotate] [-E EMMC_RAW] [-L SERIAL_LOG] [-P PAYLOAD] [-H] [-i IMAGE] [-p SSH_PORT] [-s SERIAL_SOCK] [-q QMP_SOCK] [-m MEM_MB] [-e] [-u] [-S]
 #   -k rotate  boot the REAL Rotate OS kernel built by `build.sh kernel-virt` (build/out/kernel-virt/Image): virtio/PCI/PL011
@@ -39,7 +41,7 @@ fi
 SNAPOPT=""; [ $SNAP = 1 ] && SNAPOPT=,snapshot=on
 if [ $FWONLY = 0 ]; then
   [ -f "$IMG" ] || { echo "no image $IMG; run prepare-vm.sh" >&2; exit 1; }
-  args+=(-drive if=none,id=d0,format=qcow2,file="$IMG"${SNAPOPT} -device virtio-blk-pci,drive=d0)
+  args+=(-drive if=none,id=d0,format=qcow2,file="$IMG${SNAPOPT}" -device virtio-blk-pci,drive=d0)
   if [ -f "$PAYLOAD" ]; then args+=(-drive if=none,id=d1,format=raw,readonly=on,file="$PAYLOAD" -device virtio-blk-pci,drive=d1); fi
   if [ -n "$EMMC" ]; then
     case "$EMMC" in /dev/*) echo "refusing device path" >&2; exit 1;; esac
@@ -58,7 +60,7 @@ fi
 if [ $HEADLESS = 1 ]; then
   rm -f "$SERIAL_SOCK" "$QMP_SOCK"
   LF=; [ -n "$SLOG" ] && LF=,logfile="$SLOG"
-  args+=(-display none -chardev socket,id=ser0,path="$SERIAL_SOCK",server=on,wait=off${LF} -serial chardev:ser0
+  args+=(-display none -chardev socket,id=ser0,path="$SERIAL_SOCK",server=on,wait=off"${LF}" -serial chardev:ser0
          -qmp unix:"$QMP_SOCK",server=on,wait=off)
 else
   args+=(-display gtk -serial mon:stdio -qmp unix:"$QMP_SOCK",server=on,wait=off)

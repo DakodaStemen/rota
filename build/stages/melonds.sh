@@ -19,6 +19,7 @@
 # The profile is keyed by the object's absolute path, so BOTH passes build in /build/out/build inside the chroot.
 # Needs sudo + network (first run: ALARM chroot, pacman, git clones of FetchContent deps).
 STAGE_NAME="${MELONDS_MODE:-instrument}"
+# shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 
 MODE="$STAGE_NAME"                       # instrument | use

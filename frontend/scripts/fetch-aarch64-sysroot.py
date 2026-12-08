@@ -4,12 +4,14 @@ no apt config change) into a directory usable as ROTATE_AARCH64_SYSROOT for cmak
 
 usage: fetch-aarch64-sysroot.py OUT_DIR [suite]     (suite defaults to this host's VERSION_CODENAME)
 libc/libstdc++/libgcc come from the host's g++-aarch64-linux-gnu cross toolchain and are skipped.
+Indexes and .debs are fetched over HTTPS; every .deb (including a cached one) must match the SHA256 listed in the
+Packages index or the script stops. The index's own InRelease signature is not checked (no apt keyring use).
 """
-import io, lzma, os, re, subprocess, sys, urllib.request
+import hashlib, lzma, os, re, subprocess, sys, urllib.request
 
 ROOTS = ["libsdl2-dev", "libsdl2-ttf-dev", "zlib1g-dev"]
 SKIP = {"libc6", "libc6-dev", "libgcc-s1", "libstdc++6", "gcc-15-base", "gcc-14-base", "gcc-16-base", "libgcc-15-dev", "debconf", "dpkg", "perl-base", "install-info"}
-BASE = "http://ports.ubuntu.com/ubuntu-ports"
+BASE = "https://ports.ubuntu.com/ubuntu-ports"
 
 
 def suite_default():
@@ -30,10 +32,18 @@ def load_index(suite):
                 print("skip", url, e, file=sys.stderr)
                 continue
             for block in data.split("\n\n"):
-                f = dict(re.findall(r"^([A-Za-z-]+): (.*)$", block, re.M))
+                f = dict(re.findall(r"^([A-Za-z0-9-]+): (.*)$", block, re.M))
                 if "Package" in f:
                     pk[f["Package"]] = f  # later pockets override
     return pk
+
+
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 def deps(f):
@@ -62,8 +72,16 @@ def main():
     os.makedirs(dl, exist_ok=True)
     for n in sorted(want):
         fn = os.path.join(dl, os.path.basename(idx[n]["Filename"]))
-        if not os.path.exists(fn):
-            urllib.request.urlretrieve(f"{BASE}/{idx[n]['Filename']}", fn)
+        want_sha = idx[n].get("SHA256", "").strip().lower()
+        if not re.fullmatch(r"[0-9a-f]{64}", want_sha):
+            raise SystemExit(f"{n}: no SHA256 in the Packages index, refusing to unpack")
+        if not os.path.exists(fn) or sha256_file(fn) != want_sha:
+            urllib.request.urlretrieve(f"{BASE}/{idx[n]['Filename']}", fn + ".part")
+            got = sha256_file(fn + ".part")
+            if got != want_sha:
+                os.remove(fn + ".part")
+                raise SystemExit(f"{n}: sha256 {got} != index {want_sha}")
+            os.replace(fn + ".part", fn)
         subprocess.check_call(["dpkg", "-x", fn, out])
     print(f"unpacked {len(want)} packages into {out}")
 

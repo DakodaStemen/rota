@@ -42,7 +42,7 @@ Mesa was not rebuilt for this document; the aggregation scripts are in `build/wo
 ### 1.2 Environment file (`harness/env.sh`)
 
 ```sh
-B=/home/dakoda/Projects/rotate-os/build/work/gpu-shim
+B=$ROOT/build/work/gpu-shim   # ROOT = repository checkout
 I=$B/inst/lib/x86_64-linux-gnu
 export __EGL_VENDOR_LIBRARY_FILENAMES=$B/inst/share/glvnd/egl_vendor.d/50_mesa.json
 export LD_LIBRARY_PATH=$I
