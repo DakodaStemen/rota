@@ -53,7 +53,7 @@ jobs:
   frontend:
     name: Frontend host build and unit tests
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -72,15 +72,32 @@ jobs:
       # idle_cpu is a CPU-time threshold (<= 2 ticks in 2 s) that depends on host load; it is
       # excluded on shared runners and stays in the local gate (qemu/ci.sh). uinput_e2e skips
       # itself (exit 77) when /dev/uinput is not writable.
+      - name: Ignore virtual lid switch in logind
+        run: |
+          # uinput_e2e emits SW_LID; make sure logind can never act on it (a suspend would stall the VM).
+          sudo mkdir -p /etc/systemd/logind.conf.d
+          printf '[Login]\nHandleLidSwitch=ignore\nHandleLidSwitchExternalPower=ignore\nHandleLidSwitchDocked=ignore\n' | sudo tee /etc/systemd/logind.conf.d/99-ci.conf >/dev/null
+          sudo systemctl reload systemd-logind
+          v=$(busctl get-property org.freedesktop.login1 /org/freedesktop/login1 org.freedesktop.login1.Manager HandleLidSwitch)
+          echo "HandleLidSwitch: $v"
+          [ "$v" = 's "ignore"' ] || { echo "logind did not pick up HandleLidSwitch=ignore" >&2; exit 1; }
+
       - name: ctest
         run: |
           # Output goes to a file, not a pipe, so a leaked child cannot keep the step open; the whole
           # run is bounded by timeout(1) and the log and process table are always printed.
           set +e
-          timeout -k 10 600 ctest --test-dir "$RUNNER_TEMP/fe" -V --timeout 120 -E '^idle_cpu$' \
+          timeout -s KILL 420 ctest --test-dir "$RUNNER_TEMP/fe" -V --timeout 120 --output-on-failure -E '^idle_cpu$' \
             >"$RUNNER_TEMP/ctest.log" 2>&1 </dev/null
           rc=$?
           tail -n 150 "$RUNNER_TEMP/ctest.log"
           echo "ctest exit code: $rc"
           ps -eo pid,ppid,etime,stat,args | grep -E 'rotate|test_|ctest|sudo' | grep -v grep || true
           exit "$rc"
+
+      - name: Kill leftover test processes
+        if: always()
+        run: |
+          sudo pkill -KILL -x rotate-swiveld || true
+          sudo pkill -KILL -x test_uinput || true
+          sudo pkill -KILL -x ctest || true
