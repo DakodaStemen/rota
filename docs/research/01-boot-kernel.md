@@ -1,6 +1,6 @@
 # Phase 1 research 01: boot chain and kernel (Anbernic RG Rotate, UMS512/T618)
 
-Access date: 2026-10-31. Method: GitHub REST API via `gh` (metadata, trees, file contents) and one treeless `git clone --bare` of `thwonp/linux-mainline-sprd` (branch `rotate-fixes`) for commit lists. No hardware touched, nothing flashed, `spd_dump` not run. Scratch copies live in `~/.hermes/profiles/research/cache/scratch/r1/` (not durable).
+Access date: 2026-10-31. Method: GitHub REST API via `gh` (metadata, trees, file contents) and one treeless `git clone --bare` of `thwonp/linux-mainline-sprd` (branch `rotate-fixes`) for commit lists. No hardware touched, nothing flashed, `spd_dump` not run.
 
 Source kinds: **P** = primary (upstream repo file/metadata), **S** = secondary (PR text, README prose by the same authors). "UNVERIFIED" = not confirmed from a source or by running something.
 
@@ -59,12 +59,12 @@ Read from `chipram/nand_spl/emmc_boot.c` on branch `rotate` (P), not just the RE
 - Variant to build: `open` (SECBOOT on, four RSA image checks stubbed, unsigned, DHTB by python packer). Output `out/open/spl_a_open.img`, 4 MiB: 512 B DHTB header at 0, payload at 0x200, zero padded. (Armbian family config, below.)
 - Branch caution: `rotate` README describes `signed`/`signed-open` variants that need vendored `tools/` and signing keys; `armbian` branch drops `tools/` and keys and its `build.sh all` builds only three variants (commit `3c5f3547ff` message). Prefer `armbian` for a clean public build.
 
-### Flash procedure (for Dakoda, not performed)
+### Flash procedure (not performed)
 Source: Armbian [README.flash-bootloader-first.txt](https://github.com/armbian/build/blob/6085c92674bd4f59beffa7b6a936818446eb817f/config/optional/boards/anbernic-rg-rotate/_packages/bsp-cli/boot/README.flash-bootloader-first.txt) (S) and [beebono README "Flash and connect"](https://github.com/beebono/rg-rotate-linux/blob/main/README.md) (S). The SPL goes to the eMMC **hardware boot partitions** (`splloader` = boot0, `splloader_bak` = boot1), not to a user-area partition.
 - BootROM USB id: `1782:4d00`. `514c:8850` is a different mode and will not work (Armbian README).
-- FDL files: `fdl1-dl.bin` loaded at `0x5500`, `fdl2-dl.bin` at `0x9efffe00`. They are vendor-PAC files, not shipped by Armbian. MIROKI commits copies at [tools/fdl1-dl.bin](https://github.com/beebono/MIROKI/tree/main/tools) and `fdl2-dl.bin` (P; redistribution licence UNVERIFIED). Mission doc names GammaOSNext UnisocBypass as another source; not read in this task, UNVERIFIED.
+- FDL files: `fdl1-dl.bin` loaded at `0x5500`, `fdl2-dl.bin` at `0x9efffe00`. They are vendor-PAC files, not shipped by Armbian. MIROKI commits copies at [tools/fdl1-dl.bin](https://github.com/beebono/MIROKI/tree/main/tools) and `fdl2-dl.bin` (P; redistribution licence UNVERIFIED). GammaOSNext UnisocBypass is another reported source; not read here, UNVERIFIED.
 - Armbian's exact sequence: back up both slots (`r splloader 0 0x400000 stock_boot0.bak`, same for `splloader_bak`), write `splloader` first, **cold** power cycle and confirm boot, then write `splloader_bak`. From a running Linux/Android instead: `dd` to `/dev/mmcblkNboot0` after `echo 0 > /sys/block/mmcblkNboot0/force_ro`.
-- DISCREPANCY on entering download mode: Armbian README says hold the small tact switch on the mainboard, **not** Home; beebono README says hold the Home/Back combo button while plugging USB. Needs one physical confirmation by Dakoda. UNVERIFIED which is right for this unit.
+- DISCREPANCY on entering download mode: Armbian README says hold the small tact switch on the mainboard, **not** Home; beebono README says hold the Home/Back combo button while plugging USB. Needs one physical confirmation by the owner. UNVERIFIED which is right for this unit.
 - Pre-flash integrity check Armbian provides: `d[0:4]==b"DHTB"`, length 4 MiB, SHA256 of `d[0x200:0x200+size]` equals header bytes 8..0x28, `size` at 0x30. Run this on the built image on the host before anyone flashes (safe, host-only).
 - Recovery claim: BootROM is mask ROM, so a bad SPL is recoverable over USB (Armbian README, S; consistent with beebono README "Recovery"). Do not rely on boot0→boot1 fallback.
 
@@ -103,7 +103,7 @@ From Armbian `create_partition_table()` in [sprd-ums512.conf](https://github.com
 - Files: defconfig [`arch/arm64/configs/ums512_defconfig`](https://github.com/thwonp/linux-mainline-sprd/blob/rotate-fixes/arch/arm64/configs/ums512_defconfig) (839 lines, `CONFIG_LOCALVERSION="-sprd-ums512"`); DTS in `arch/arm64/boot/dts/sprd/`: **`ums512-rg-rotate.dts`** (model "Anbernic RG Rotate", compatible `sprd,ums512-1h10`, `sprd,ums512`), `ums512-1h10.dts` (generic board), `ums512.dtsi` (SoC); Makefile builds both `ums512-1h10.dtb` and `ums512-rg-rotate.dtb`. Defconfig is byte-for-byte unchanged vs beebono `rg-rotate` per `git diff` (only the two DTS files differ: +59/-32 lines).
 - Branch topology caveat: `thwonp/linux-mainline-sprd` default branch is `ums9230`; clone with `-b rotate-fixes`. It is a fork, so history is huge (treeless bare clone took ~2m45s).
 - Why not beebono `rg-rotate`: it keeps `pmsys` rproc disabled ("CM4 stays behind stock lock", commit `9d13425e36`), which is what thwonp reversed to get suspend and sensor hub working. Why not `emmc-cfw`: MIROKI-specific, no SPL/u-boot dual-boot (section 9).
-- DEVICE-BRINGUP claims kernel 7.1 verified on device; no source says 7.2.9 + `rotate-fixes` was boot-tested by Dakoda or the authors beyond thwonp's own commit messages. UNVERIFIED on our image.
+- DEVICE-BRINGUP claims kernel 7.1 verified on device; no source says 7.2.9 + `rotate-fixes` was boot-tested by the authors beyond thwonp's own commit messages. UNVERIFIED on our image.
 
 ## 7. Subsystem status matrix
 
@@ -180,7 +180,7 @@ Build-script reference: Armbian [sprd-ums512.conf](https://github.com/armbian/bu
 
 ## 11. Risks and open questions
 
-1. **Flashing the SPL is the one irreversible-looking step**; recovery needs BootROM USB download mode and the vendor FDL files. Exact steps for Dakoda (not executed):
+1. **Flashing the SPL is the one irreversible-looking step**; recovery needs BootROM USB download mode and the vendor FDL files. Exact steps (not executed):
    - Back up `splloader` and `splloader_bak` with the Armbian `r splloader 0 0x400000 ...` commands; write `splloader` first, cold-boot, then `splloader_bak`.
    - Confirm which physical button enters `1782:4d00` (Armbian: mainboard tact switch; beebono: Home/Back). Conflict not resolved.
 2. **FDL licensing/availability**: `fdl1-dl.bin`/`fdl2-dl.bin` are vendor binaries; MIROKI commits them, Armbian says to get them from a PAC. Source rights UNVERIFIED.

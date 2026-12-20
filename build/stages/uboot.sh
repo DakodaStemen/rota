@@ -2,6 +2,7 @@
 # Stage uboot: crackerjacques/u-boot-ums512 @ pinned sha + 5 Armbian patches (armbian/build PR #10813),
 # ARCH=arm on EVERY make pass, wrapped in a DHTB container.
 # Output: out/uboot/uboot_dhtb.img (SD p1 'uboot'), u-boot-dtb.bin, pm_bootcode.bin
+# shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 setup_ccache
 PATCHES=("$B"/patches/uboot/*.patch)
@@ -23,5 +24,5 @@ cp u-boot-dtb.bin uboot_dhtb.img "$OUT/uboot/"
 python3 -I "$B/lib/check-dhtb.py" "$OUT/uboot/uboot_dhtb.img" - "$UBOOT_MAX_PAYLOAD"
 # pm_bootcode.bin: CM4 boot stub from GPL source (base618 scripts/build-pm-bootcode.sh, MIT)
 sh "$ROOT/upstream/base618/scripts/build-pm-bootcode.sh" "$D" "$OUT/uboot/pm_bootcode.bin" || say "pm_bootcode not built (non-fatal)"
-( cd "$OUT/uboot" && sha256sum * | tee SHA256SUMS )
+( cd "$OUT/uboot" && sha256sum -- * | tee SHA256SUMS )
 stage_end

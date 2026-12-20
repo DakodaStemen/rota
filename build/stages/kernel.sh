@@ -2,6 +2,7 @@
 # Stage kernel: thwonp/linux-mainline-sprd rotate-fixes @ pinned sha, out-of-tree (O=) build so
 # upstream/ stays untouched. ums512_defconfig + kernel/rotate.config + kernel/fragments.d/*.config.
 # Output: out/kernel/{Image,ums512-rg-rotate.dtb,config,modules/(lib/modules/<rel>),release,SHA256SUMS}
+# shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 setup_ccache
 SRC="$ROOT/upstream/linux-mainline-sprd"

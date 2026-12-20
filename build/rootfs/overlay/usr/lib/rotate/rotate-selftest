@@ -97,10 +97,16 @@ chk_drm() {
   reason "$n connectors but none connected with modes"; return 1
 }
 chk_gpu() {
-  ls -l /dev/dri/renderD* 2>&1; echo "== panfrost bound devices"; ls -l /sys/bus/platform/drivers/panfrost/ 2>&1 | grep -v -E '^total|bind|uevent'
+  ls -l /dev/dri/renderD* 2>&1; echo "== panfrost bound devices"
+  # sysfs driver dirs hold fixed-format names (no spaces/newlines), so ls | grep is safe here
+  # shellcheck disable=SC2010
+  ls -l /sys/bus/platform/drivers/panfrost/ 2>&1 | grep -v -E '^total|bind|uevent'
   echo "== lsmod"; lsmod | grep -i -E 'panfrost|gpu_sched|drm_shmem' ; echo "== dmesg"; dmesg --color=never | grep -i -E 'panfrost|mali|gpu' | head -30
   for d in /sys/class/devfreq/*; do [ -d "$d" ] || continue; echo "== devfreq $(basename "$d") (cur_freq deliberately not read)"; for a in name governor available_frequencies available_governors; do echo "$a=$(rd "$d/$a")"; done; done
-  local bound; bound=$(ls /sys/bus/platform/drivers/panfrost/ 2>/dev/null | grep -c -E '^[0-9a-f]+\.')
+  local bound
+  # same fixed-format sysfs names as above
+  # shellcheck disable=SC2010
+  bound=$(ls /sys/bus/platform/drivers/panfrost/ 2>/dev/null | grep -c -E '^[0-9a-f]+\.')
   if [ "$bound" -gt 0 ]; then reason "panfrost bound to $bound device(s); $(dmesg --color=never | grep -i -m1 -E 'panfrost.*(mali|gpu)' | cut -c1-90)"; return 0; fi
   missing "panfrost not bound to any device"
 }
@@ -200,7 +206,7 @@ chk_cpufreq() {
     trap 'restore; exit 143' TERM INT
     echo "== policy$pol timing on cpu$cpu: governor performance, each OPP pinned, rotate-spin x3, median (spin: 4e8 dependent adds)"
     echo "performance" > "$ps/scaling_governor" 2>/dev/null
-    local cur_max=$o_max rows="" f t k
+    local cur_max=$o_max rows="" f t
     for f in $(echo "$freqs" | tr ' ' '\n' | sort -n | uniq); do
       if [ "$f" -ge "$cur_max" ]; then echo "$f" > "$ps/scaling_max_freq" 2>/dev/null; echo "$f" > "$ps/scaling_min_freq" 2>/dev/null
       else echo "$f" > "$ps/scaling_min_freq" 2>/dev/null; echo "$f" > "$ps/scaling_max_freq" 2>/dev/null; fi

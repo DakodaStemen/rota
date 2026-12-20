@@ -1,0 +1,3 @@
+# Follow `. "$(dirname "$0")/../lib/common.sh"` style sources (each has a `# shellcheck source=` directive).
+external-sources=true
+source-path=SCRIPTDIR

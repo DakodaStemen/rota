@@ -45,7 +45,7 @@ Accessed 2026-10-31. Local tree: `upstream/linux-mainline-sprd` @ `fedeb60b6` (b
 - DDR/bus (scu/periph/gic tables exist in the engine) not exposed as devfreq; memory-bound loads will not scale.
 - Calibration: voltages come from the stock T618 bin tables, not a per-chip efuse bin ("no cpu-bin nvmem cells", `ums512.dtsi:76-78`). Some chips may be unstable at the table minimum; test stability at each OPP.
 
-## Measurement plan (needs the device; Dakoda runs it)
+## Measurement plan (needs the device; needs the device)
 
 Step 0: read, do not set:
 - `cat /sys/devices/system/cpu/cpufreq/policy*/{scaling_driver,scaling_governor,cpuinfo_min_freq,cpuinfo_max_freq,scaling_available_frequencies,scaling_cur_freq}` (expect driver `sprd-cpufreq`, policies 0 and 6; if the driver is `cpufreq-dt`, this analysis does not apply).
@@ -77,4 +77,4 @@ Step 2: voltage / power. Needs a USB power meter or the battery gauge:
 ## Handoffs
 
 - `git` lane: replace the stale comment at `ums512.dtsi:176-190` after Step 1 results exist (do not edit upstream tree).
-- Device test: Dakoda, one instruction: "boot the SD image, run `scripts/cpufreq-probe.sh` (to be written by the build lane per this plan), save the output to the SD card".
+- Device test, one instruction: "boot the SD image, run `scripts/cpufreq-probe.sh` (to be written by the build lane per this plan), save the output to the SD card".

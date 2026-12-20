@@ -35,18 +35,18 @@ Host: Ubuntu 26.04, kernel 7.0.0-38-generic, installed 2026-10-31 via `apt-get i
 ### Verification output
 - `qemu-aarch64-static --version` → `qemu-aarch64 version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)`
 - `ls /proc/sys/fs/binfmt_misc/ | grep aarch64` → `qemu-aarch64`, `qemu-aarch64_be`; entry is `enabled`, interpreter `/usr/bin/qemu-aarch64`, flags `POF` (P=preserve argv0, O=open binary, F=fix binary, so chroots need no copied interpreter).
-- Not run: the e2fsprogs/dosfstools `mkfs.*` version probes (blocked by the agent safety filter). Package versions come from dpkg.
+- Not run: the e2fsprogs/dosfstools `mkfs.*` version probes (not run in this setup pass). Package versions come from dpkg.
 
 Rollback: `sudo apt-get remove <pkgs>`; `sudo rm /usr/local/bin/qemu-aarch64-static`.
 
-## Upstream clones (`/home/dakoda/Projects/rotate-os/upstream/`)
+## Upstream clones (`upstream/` at the repository root, gitignored)
 
 | Dir | Source | Branch | HEAD | Size on disk |
 |---|---|---|---|---|
 | rg-rotate-linux | github.com/beebono/rg-rotate-linux (`--recurse-submodules --shallow-submodules --depth 50`) | main | 94d2d273c20aeabec2b4c6b160e33e0c2d26dd41 | 5.0G |
 | base618 | github.com/thwonp/base618 (depth 50) | main | a1a1801f7dafa649d6dddf6c307529d7ee57b93c | 2.7M |
 | plorpOS | github.com/thwonp/plorpOS (depth 50) | main | f555b889f441f28d872f7e5012a6dff8da9a583e | 28M |
-| linux-mainline-sprd | github.com/thwonp/linux-mainline-sprd (depth 50, `--branch rotate-fixes`) | rotate-fixes | fedeb60b65055aacc35f4231692f808748c5de31 | 2.1G |
+| linux-mainline-sprd | github.com/thwonp/linux-mainline-sprd (depth 50, `--branch rotate-fixes`) | rotate-fixes | 8dd3fac9562f89065b6022a6dcfd32f13e8645d4 (pin in `build/pins.env`; was fedeb60b65055aacc35f4231692f808748c5de31) | 2.1G |
 | ums512_spl | github.com/crackerjacques/ums512_spl (depth 50) | rotate | ed5b882070e5d9ff237b91420c076bb4a03688db | 46M |
 | MIROKI | github.com/beebono/MIROKI (depth 50) | main | ff83b88c514172065bace70d5f393a521a381c1f | 94M |
 | GammaOSNext | github.com/TheGammaSqueeze/GammaOSNext (depth 1) | main | 3ed709a29b26625f8cd52f98e164c98acb609beb | 20M |
@@ -54,7 +54,7 @@ Rollback: `sudo apt-get remove <pkgs>`; `sudo rm /usr/local/bin/qemu-aarch64-sta
 GammaOSNext: GitHub API reported repo size 9878 KB, far under the 5 GB cap, so it was cloned (UX reference only).
 
 ### rg-rotate-linux submodules (`git submodule status`)
-Names differ from the mission brief (it says linux-mainline-sprd / u-boot-ums512 / ums512_spl):
+Names differ from the original project brief (it said linux-mainline-sprd / u-boot-ums512 / ums512_spl):
 
 | Path | Commit | Size |
 |---|---|---|

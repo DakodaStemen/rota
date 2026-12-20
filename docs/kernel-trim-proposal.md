@@ -1,11 +1,11 @@
 # Kernel config trim proposal: RG Rotate (ums512_defconfig, Linux 7.2.9)
 
 Author lane: codebase (internal research, read-only). Date: 2026-10-31.
-Tree analysed: `/home/dakoda/Projects/rotate-os/upstream/linux-mainline-sprd` @ `fedeb60b6` (thwonp `rotate-fixes`), not modified. Validation ran in a throw-away worktree (removed).
+Tree analysed: `upstream/linux-mainline-sprd` @ `fedeb60b6` (thwonp `rotate-fixes`), not modified. Validation ran in a throw-away worktree (removed).
 
 Artifacts:
-- Fragment: `/home/dakoda/Projects/rotate-os/docs/kernel-trim.config` (374 lines of settings)
-- Evidence: `/home/dakoda/Projects/rotate-os/docs/kernel-trim-evidence/` (`base.config`, `trimmed.config`, `merge_config.log`, `dtb-enabled-compatibles.txt`, `removed-symbols.txt`)
+- Fragment: `docs/kernel-trim.config` (374 lines of settings)
+- Evidence: `docs/kernel-trim-evidence/` (`base.config`, `trimmed.config`, `merge_config.log`, `dtb-enabled-compatibles.txt`, `removed-symbols.txt`)
 
 ## 1. Summary
 
@@ -601,7 +601,7 @@ Deep sleep per base618/plorpOS (research 02 section 1.1): `SPRD_PMSYS_REMOTEPROC
 ## 8. Validation (what was run)
 
 ```
-git worktree add --detach /home/dakoda/.hermes/cache/scratch/kcfg-<n> fedeb60b      # removed afterwards
+git worktree add --detach $SCRATCH/kcfg-<n> fedeb60b      # removed afterwards
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- ums512_defconfig
 ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- scripts/kconfig/merge_config.sh .config kernel-trim.config
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- olddefconfig                           # no change (idempotent)
@@ -614,7 +614,7 @@ Results (`evidence/merge_config.log`, `trimmed.config`):
 - Symbols that Kconfig forced back on despite earlier attempts, so removed from the fragment: `FRAME_POINTER` (arm64 `ARCH_WANT_FRAME_POINTERS`), `CRYPTO_ECDH` (selected by Bluetooth SMP), `DRM_PANEL_ORIENTATION_QUIRKS`.
 - Programmatic check: every DTS-bound symbol from section 2 that was on in the base config is still on after the merge.
 - **Not done (by instruction):** no kernel build. Link-time / build-time breakage from missing selects is therefore **UNVERIFIED**. Highest-risk spots to look at first in the tools lane's build: the `sound/soc/sprd/vendor` objects (dropping `SND_SOC_GENERIC_DMAENGINE_PCM`, `SND_SOC_UMS9230_DIGITAL`), `drm_client_setup` link in `sprd_drm.c` (guarded by the `DRM_HDLCD` keep), and anything using `CRYPTO_USER_API`-style AF_ALG (kept via `CRYPTO_USER_API_RNG`).
-- Worktree `/home/dakoda/.hermes/cache/scratch/kcfg-*` removed with `git worktree remove --force` + `git worktree prune`; source tree `git status` clean.
+- Worktree `$SCRATCH/kcfg-*` removed with `git worktree remove --force` + `git worktree prune`; source tree `git status` clean.
 
 ## 9. Unknowns and hand-offs
 

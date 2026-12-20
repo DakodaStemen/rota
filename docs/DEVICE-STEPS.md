@@ -1,4 +1,4 @@
-# Rotate OS: device steps for Dakoda
+# Rotate OS: device steps
 
 Short steps, one action each. Run every command on the PC. If a step says **Stop if**, stop there and send me the output.
 
@@ -19,8 +19,8 @@ Sources: `upstream/base618/AGENTS.md`, `upstream/base618/docs/install.md`, `upst
 
 ```sh
 mkdir -p ~/rotate-flash && cd ~/rotate-flash
-cp ~/Projects/rotate-os/upstream/rg-rotate-linux/tools/spd_dump/spd_dump .
-cp ~/Projects/rotate-os/upstream/MIROKI/tools/fdl1-dl.bin ~/Projects/rotate-os/upstream/MIROKI/tools/fdl2-dl.bin .
+cp <repo>/upstream/rg-rotate-linux/tools/spd_dump/spd_dump .
+cp <repo>/upstream/MIROKI/tools/fdl1-dl.bin <repo>/upstream/MIROKI/tools/fdl2-dl.bin .
 ./spd_dump --help | head -1
 ```
 
@@ -29,8 +29,8 @@ Expect: `ver:239, sha1:d61a6a2e…`
 2. Allow USB access to download mode:
 
 ```sh
-sudo cp ~/Projects/rotate-os/upstream/rg-rotate-linux/tools/spd_dump/90-spd-dump.rules /etc/udev/rules.d/
-sudo cp ~/Projects/rotate-os/upstream/rg-rotate-linux/tools/spd_dump/40-rgrotate-console-mm-ignore.rules /etc/udev/rules.d/
+sudo cp <repo>/upstream/rg-rotate-linux/tools/spd_dump/90-spd-dump.rules /etc/udev/rules.d/
+sudo cp <repo>/upstream/rg-rotate-linux/tools/spd_dump/40-rgrotate-console-mm-ignore.rules /etc/udev/rules.d/
 sudo udevadm control --reload-rules
 ```
 
@@ -103,7 +103,7 @@ The SPL is base618's: crackerjacques's open SPL with `cm4_sec()` skipped. Deep s
 1. Check the image:
 
 ```sh
-cd ~/Projects/rotate-os/build/out/image && sha256sum -c SHA256SUMS
+cd <repo>/build/out/image && sha256sum -c SHA256SUMS
 ```
 
 Expect: `rotate-os.spl.img: OK`.
@@ -112,8 +112,8 @@ Expect: `rotate-os.spl.img: OK`.
 
 ```sh
 cd ~/rotate-flash
-SPD_DUMP=$PWD/spd_dump sh ~/Projects/rotate-os/upstream/base618/scripts/flash-spl.sh \
-  ~/rotate-flash ~/Projects/rotate-os/build/out/image/rotate-os.spl.img
+SPD_DUMP=$PWD/spd_dump sh <repo>/upstream/base618/scripts/flash-spl.sh \
+  ~/rotate-flash <repo>/build/out/image/rotate-os.spl.img
 ```
 
 The script backs up the slot, writes it, reads it back and compares.
@@ -137,7 +137,7 @@ Find the card by its size. It must show `RM 1`.
 2. Write it:
 
 ```sh
-sudo ~/Projects/rotate-os/build/flash-sd.sh /dev/sdX
+sudo <repo>/build/flash-sd.sh /dev/sdX
 ```
 
 - Replace `sdX` with the card's name from step 1.

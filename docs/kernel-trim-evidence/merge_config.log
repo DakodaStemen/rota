@@ -1,1470 +1,1470 @@
 Using .config as base
-Merging /home/dakoda/.hermes/cache/scratch/kernel-trim.config
-Value of CONFIG_POSIX_MQUEUE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Merging $SCRATCH/kernel-trim.config
+Value of CONFIG_POSIX_MQUEUE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_POSIX_MQUEUE=y
 New value: # CONFIG_POSIX_MQUEUE is not set
 
-Value of CONFIG_AUDIT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_AUDIT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_AUDIT=y
 New value: # CONFIG_AUDIT is not set
 
-Value of CONFIG_PREEMPT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PREEMPT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_PREEMPT=y
 New value: # CONFIG_PREEMPT is not set
 
-Value of CONFIG_PREEMPT_LAZY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PREEMPT_LAZY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_PREEMPT_LAZY is not set
 New value: CONFIG_PREEMPT_LAZY=y
 
-Value of CONFIG_PREEMPT_DYNAMIC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PREEMPT_DYNAMIC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_PREEMPT_DYNAMIC is not set
 New value: CONFIG_PREEMPT_DYNAMIC=y
 
-Value of CONFIG_BSD_PROCESS_ACCT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BSD_PROCESS_ACCT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BSD_PROCESS_ACCT=y
 New value: # CONFIG_BSD_PROCESS_ACCT is not set
 
-Value of CONFIG_BSD_PROCESS_ACCT_V3 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BSD_PROCESS_ACCT_V3 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BSD_PROCESS_ACCT_V3=y
 New value: # CONFIG_BSD_PROCESS_ACCT_V3 is not set
 
-Value of CONFIG_TASKSTATS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TASKSTATS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TASKSTATS=y
 New value: # CONFIG_TASKSTATS is not set
 
-Value of CONFIG_TASK_XACCT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TASK_XACCT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TASK_XACCT=y
 New value: # CONFIG_TASK_XACCT is not set
 
-Value of CONFIG_TASK_IO_ACCOUNTING is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TASK_IO_ACCOUNTING is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TASK_IO_ACCOUNTING=y
 New value: # CONFIG_TASK_IO_ACCOUNTING is not set
 
-Value of CONFIG_UCLAMP_TASK is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_UCLAMP_TASK is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_UCLAMP_TASK is not set
 New value: CONFIG_UCLAMP_TASK=y
 
-Value of CONFIG_NUMA_BALANCING is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NUMA_BALANCING is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NUMA_BALANCING=y
 New value: # CONFIG_NUMA_BALANCING is not set
 
-Value of CONFIG_CGROUP_HUGETLB is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CGROUP_HUGETLB is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CGROUP_HUGETLB=y
 New value: # CONFIG_CGROUP_HUGETLB is not set
 
-Value of CONFIG_CGROUP_PERF is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CGROUP_PERF is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CGROUP_PERF=y
 New value: # CONFIG_CGROUP_PERF is not set
 
-Value of CONFIG_KALLSYMS_ALL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KALLSYMS_ALL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KALLSYMS_ALL=y
 New value: # CONFIG_KALLSYMS_ALL is not set
 
-Value of CONFIG_PROFILING is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PROFILING is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_PROFILING=y
 New value: # CONFIG_PROFILING is not set
 
-Value of CONFIG_KEXEC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KEXEC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KEXEC=y
 New value: # CONFIG_KEXEC is not set
 
-Value of CONFIG_KEXEC_FILE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KEXEC_FILE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KEXEC_FILE=y
 New value: # CONFIG_KEXEC_FILE is not set
 
-Value of CONFIG_NUMA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NUMA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NUMA=y
 New value: # CONFIG_NUMA is not set
 
-Value of CONFIG_XEN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_XEN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_XEN=y
 New value: # CONFIG_XEN is not set
 
-Value of CONFIG_ARM64_PTR_AUTH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM64_PTR_AUTH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM64_PTR_AUTH=y
 New value: # CONFIG_ARM64_PTR_AUTH is not set
 
-Value of CONFIG_ARM64_BTI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM64_BTI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM64_BTI=y
 New value: # CONFIG_ARM64_BTI is not set
 
-Value of CONFIG_ARM64_MTE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM64_MTE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM64_MTE=y
 New value: # CONFIG_ARM64_MTE is not set
 
-Value of CONFIG_CMDLINE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CMDLINE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CMDLINE="loglevel=7"
 New value: CONFIG_CMDLINE="loglevel=3"
 
-Value of CONFIG_EFI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_EFI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_EFI=y
 New value: # CONFIG_EFI is not set
 
-Value of CONFIG_CPU_IDLE_GOV_MENU is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CPU_IDLE_GOV_MENU is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CPU_IDLE_GOV_MENU=y
 New value: # CONFIG_CPU_IDLE_GOV_MENU is not set
 
-Value of CONFIG_CPU_IDLE_GOV_TEO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CPU_IDLE_GOV_TEO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_CPU_IDLE_GOV_TEO is not set
 New value: CONFIG_CPU_IDLE_GOV_TEO=y
 
-Value of CONFIG_CPU_FREQ_GOV_USERSPACE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CPU_FREQ_GOV_USERSPACE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CPU_FREQ_GOV_USERSPACE=m
 New value: # CONFIG_CPU_FREQ_GOV_USERSPACE is not set
 
-Value of CONFIG_CPU_FREQ_GOV_ONDEMAND is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CPU_FREQ_GOV_ONDEMAND is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CPU_FREQ_GOV_ONDEMAND=y
 New value: # CONFIG_CPU_FREQ_GOV_ONDEMAND is not set
 
-Value of CONFIG_CPU_FREQ_GOV_CONSERVATIVE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CPU_FREQ_GOV_CONSERVATIVE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CPU_FREQ_GOV_CONSERVATIVE=m
 New value: # CONFIG_CPU_FREQ_GOV_CONSERVATIVE is not set
 
-Value of CONFIG_ARM_SCPI_CPUFREQ is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM_SCPI_CPUFREQ is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM_SCPI_CPUFREQ=y
 New value: # CONFIG_ARM_SCPI_CPUFREQ is not set
 
-Value of CONFIG_ARM_SCMI_CPUFREQ is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM_SCMI_CPUFREQ is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM_SCMI_CPUFREQ=y
 New value: # CONFIG_ARM_SCMI_CPUFREQ is not set
 
-Value of CONFIG_VIRTUALIZATION is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIRTUALIZATION is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIRTUALIZATION=y
 New value: # CONFIG_VIRTUALIZATION is not set
 
-Value of CONFIG_KVM is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KVM is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KVM=y
 New value: # CONFIG_KVM is not set
 
-Value of CONFIG_SCHED_SMT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SCHED_SMT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SCHED_SMT=y
 New value: # CONFIG_SCHED_SMT is not set
 
-Value of CONFIG_STACKPROTECTOR is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_STACKPROTECTOR is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_STACKPROTECTOR=y
 New value: # CONFIG_STACKPROTECTOR is not set
 
-Value of CONFIG_RANDOMIZE_KSTACK_OFFSET is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_RANDOMIZE_KSTACK_OFFSET is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_RANDOMIZE_KSTACK_OFFSET=y
 New value: # CONFIG_RANDOMIZE_KSTACK_OFFSET is not set
 
-Value of CONFIG_MEMORY_HOTPLUG is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MEMORY_HOTPLUG is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MEMORY_HOTPLUG=y
 New value: # CONFIG_MEMORY_HOTPLUG is not set
 
-Value of CONFIG_MEMORY_HOTREMOVE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MEMORY_HOTREMOVE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MEMORY_HOTREMOVE=y
 New value: # CONFIG_MEMORY_HOTREMOVE is not set
 
-Value of CONFIG_KSM is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KSM is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KSM=y
 New value: # CONFIG_KSM is not set
 
-Value of CONFIG_MEMORY_FAILURE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MEMORY_FAILURE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MEMORY_FAILURE=y
 New value: # CONFIG_MEMORY_FAILURE is not set
 
-Value of CONFIG_TRANSPARENT_HUGEPAGE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TRANSPARENT_HUGEPAGE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TRANSPARENT_HUGEPAGE=y
 New value: # CONFIG_TRANSPARENT_HUGEPAGE is not set
 
-Value of CONFIG_LRU_GEN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_LRU_GEN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_LRU_GEN is not set
 New value: CONFIG_LRU_GEN=y
 
-Value of CONFIG_IP_PNP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IP_PNP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IP_PNP=y
 New value: # CONFIG_IP_PNP is not set
 
-Value of CONFIG_NF_CONNTRACK_FTP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_FTP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_FTP=y
 New value: # CONFIG_NF_CONNTRACK_FTP is not set
 
-Value of CONFIG_NF_CONNTRACK_H323 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_H323 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_H323=y
 New value: # CONFIG_NF_CONNTRACK_H323 is not set
 
-Value of CONFIG_NF_CONNTRACK_IRC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_IRC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_IRC=y
 New value: # CONFIG_NF_CONNTRACK_IRC is not set
 
-Value of CONFIG_NF_CONNTRACK_NETBIOS_NS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_NETBIOS_NS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_NETBIOS_NS=y
 New value: # CONFIG_NF_CONNTRACK_NETBIOS_NS is not set
 
-Value of CONFIG_NF_CONNTRACK_PPTP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_PPTP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_PPTP=y
 New value: # CONFIG_NF_CONNTRACK_PPTP is not set
 
-Value of CONFIG_NF_CONNTRACK_SANE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_SANE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_SANE=y
 New value: # CONFIG_NF_CONNTRACK_SANE is not set
 
-Value of CONFIG_NF_CONNTRACK_SIP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_SIP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_SIP=y
 New value: # CONFIG_NF_CONNTRACK_SIP is not set
 
-Value of CONFIG_NF_CONNTRACK_TFTP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_CONNTRACK_TFTP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_CONNTRACK_TFTP=y
 New value: # CONFIG_NF_CONNTRACK_TFTP is not set
 
-Value of CONFIG_NF_TABLES_NETDEV is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_TABLES_NETDEV is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_TABLES_NETDEV=y
 New value: # CONFIG_NF_TABLES_NETDEV is not set
 
-Value of CONFIG_NFT_NUMGEN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_NUMGEN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_NUMGEN=y
 New value: # CONFIG_NFT_NUMGEN is not set
 
-Value of CONFIG_NFT_CONNLIMIT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_CONNLIMIT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_CONNLIMIT=y
 New value: # CONFIG_NFT_CONNLIMIT is not set
 
-Value of CONFIG_NFT_TUNNEL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_TUNNEL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_TUNNEL=y
 New value: # CONFIG_NFT_TUNNEL is not set
 
-Value of CONFIG_NFT_QUEUE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_QUEUE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_QUEUE=y
 New value: # CONFIG_NFT_QUEUE is not set
 
-Value of CONFIG_NFT_QUOTA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_QUOTA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_QUOTA=y
 New value: # CONFIG_NFT_QUOTA is not set
 
-Value of CONFIG_NFT_HASH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_HASH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_HASH=y
 New value: # CONFIG_NFT_HASH is not set
 
-Value of CONFIG_NFT_SOCKET is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_SOCKET is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_SOCKET=y
 New value: # CONFIG_NFT_SOCKET is not set
 
-Value of CONFIG_NFT_OSF is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_OSF is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_OSF=y
 New value: # CONFIG_NFT_OSF is not set
 
-Value of CONFIG_NFT_TPROXY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_TPROXY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_TPROXY=y
 New value: # CONFIG_NFT_TPROXY is not set
 
-Value of CONFIG_NFT_SYNPROXY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_SYNPROXY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_SYNPROXY=y
 New value: # CONFIG_NFT_SYNPROXY is not set
 
-Value of CONFIG_NFT_DUP_NETDEV is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_DUP_NETDEV is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_DUP_NETDEV=y
 New value: # CONFIG_NFT_DUP_NETDEV is not set
 
-Value of CONFIG_NFT_FWD_NETDEV is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_FWD_NETDEV is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_FWD_NETDEV=y
 New value: # CONFIG_NFT_FWD_NETDEV is not set
 
-Value of CONFIG_NFT_REJECT_NETDEV is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFT_REJECT_NETDEV is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFT_REJECT_NETDEV=y
 New value: # CONFIG_NFT_REJECT_NETDEV is not set
 
-Value of CONFIG_NF_FLOW_TABLE_INET is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_FLOW_TABLE_INET is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_FLOW_TABLE_INET=y
 New value: # CONFIG_NF_FLOW_TABLE_INET is not set
 
-Value of CONFIG_NF_FLOW_TABLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NF_FLOW_TABLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NF_FLOW_TABLE=y
 New value: # CONFIG_NF_FLOW_TABLE is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_AUDIT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_AUDIT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_AUDIT=y
 New value: # CONFIG_NETFILTER_XT_TARGET_AUDIT is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_CONNMARK is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_CONNMARK is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_CONNMARK=y
 New value: # CONFIG_NETFILTER_XT_TARGET_CONNMARK is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_HL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_HL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_HL=y
 New value: # CONFIG_NETFILTER_XT_TARGET_HL is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_HMARK is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_HMARK is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_HMARK=y
 New value: # CONFIG_NETFILTER_XT_TARGET_HMARK is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_IDLETIMER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_IDLETIMER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_IDLETIMER=y
 New value: # CONFIG_NETFILTER_XT_TARGET_IDLETIMER is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_LED is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_LED is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_LED=y
 New value: # CONFIG_NETFILTER_XT_TARGET_LED is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_NETMAP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_NETMAP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_NETMAP=y
 New value: # CONFIG_NETFILTER_XT_TARGET_NETMAP is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_NFQUEUE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_NFQUEUE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_NFQUEUE=y
 New value: # CONFIG_NETFILTER_XT_TARGET_NFQUEUE is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_TEE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_TEE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_TEE=y
 New value: # CONFIG_NETFILTER_XT_TARGET_TEE is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_TPROXY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_TPROXY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_TPROXY=y
 New value: # CONFIG_NETFILTER_XT_TARGET_TPROXY is not set
 
-Value of CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP=y
 New value: # CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_CLUSTER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_CLUSTER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_CLUSTER=y
 New value: # CONFIG_NETFILTER_XT_MATCH_CLUSTER is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_CPU is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_CPU is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_CPU=y
 New value: # CONFIG_NETFILTER_XT_MATCH_CPU is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_DCCP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_DCCP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_DCCP=y
 New value: # CONFIG_NETFILTER_XT_MATCH_DCCP is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_DEVGROUP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_DEVGROUP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_DEVGROUP=y
 New value: # CONFIG_NETFILTER_XT_MATCH_DEVGROUP is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_ESP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_ESP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_ESP=y
 New value: # CONFIG_NETFILTER_XT_MATCH_ESP is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_HASHLIMIT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_HASHLIMIT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_HASHLIMIT=y
 New value: # CONFIG_NETFILTER_XT_MATCH_HASHLIMIT is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_IPCOMP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_IPCOMP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_IPCOMP=y
 New value: # CONFIG_NETFILTER_XT_MATCH_IPCOMP is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_IPVS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_IPVS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_IPVS=y
 New value: # CONFIG_NETFILTER_XT_MATCH_IPVS is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_L2TP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_L2TP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_L2TP=y
 New value: # CONFIG_NETFILTER_XT_MATCH_L2TP is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_NFACCT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_NFACCT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_NFACCT=y
 New value: # CONFIG_NETFILTER_XT_MATCH_NFACCT is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_OSF is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_OSF is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_OSF=y
 New value: # CONFIG_NETFILTER_XT_MATCH_OSF is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_RATEEST is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_RATEEST is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_RATEEST=y
 New value: # CONFIG_NETFILTER_XT_MATCH_RATEEST is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_REALM is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_REALM is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_REALM=y
 New value: # CONFIG_NETFILTER_XT_MATCH_REALM is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_SCTP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_SCTP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_SCTP=y
 New value: # CONFIG_NETFILTER_XT_MATCH_SCTP is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_STRING is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_STRING is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_STRING=y
 New value: # CONFIG_NETFILTER_XT_MATCH_STRING is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_TIME is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_TIME is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_TIME=y
 New value: # CONFIG_NETFILTER_XT_MATCH_TIME is not set
 
-Value of CONFIG_NETFILTER_XT_MATCH_U32 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NETFILTER_XT_MATCH_U32 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NETFILTER_XT_MATCH_U32=y
 New value: # CONFIG_NETFILTER_XT_MATCH_U32 is not set
 
-Value of CONFIG_IP_VS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IP_VS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IP_VS=y
 New value: # CONFIG_IP_VS is not set
 
-Value of CONFIG_IP_NF_TARGET_SYNPROXY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IP_NF_TARGET_SYNPROXY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IP_NF_TARGET_SYNPROXY=y
 New value: # CONFIG_IP_NF_TARGET_SYNPROXY is not set
 
-Value of CONFIG_IP6_NF_MATCH_MH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IP6_NF_MATCH_MH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IP6_NF_MATCH_MH=y
 New value: # CONFIG_IP6_NF_MATCH_MH is not set
 
-Value of CONFIG_IP6_NF_MATCH_SRH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IP6_NF_MATCH_SRH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IP6_NF_MATCH_SRH=y
 New value: # CONFIG_IP6_NF_MATCH_SRH is not set
 
-Value of CONFIG_IP6_NF_TARGET_SYNPROXY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IP6_NF_TARGET_SYNPROXY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IP6_NF_TARGET_SYNPROXY=y
 New value: # CONFIG_IP6_NF_TARGET_SYNPROXY is not set
 
-Value of CONFIG_IP6_NF_TARGET_NPT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IP6_NF_TARGET_NPT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IP6_NF_TARGET_NPT=y
 New value: # CONFIG_IP6_NF_TARGET_NPT is not set
 
-Value of CONFIG_BRIDGE_VLAN_FILTERING is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BRIDGE_VLAN_FILTERING is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BRIDGE_VLAN_FILTERING=y
 New value: # CONFIG_BRIDGE_VLAN_FILTERING is not set
 
-Value of CONFIG_NET_DSA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_DSA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_DSA=y
 New value: # CONFIG_NET_DSA is not set
 
-Value of CONFIG_NET_DSA_TAG_NONE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_DSA_TAG_NONE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_DSA_TAG_NONE=y
 New value: # CONFIG_NET_DSA_TAG_NONE is not set
 
-Value of CONFIG_VLAN_8021Q_GVRP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VLAN_8021Q_GVRP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VLAN_8021Q_GVRP=y
 New value: # CONFIG_VLAN_8021Q_GVRP is not set
 
-Value of CONFIG_VLAN_8021Q_MVRP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VLAN_8021Q_MVRP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VLAN_8021Q_MVRP=y
 New value: # CONFIG_VLAN_8021Q_MVRP is not set
 
-Value of CONFIG_NET_SCH_CBS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_SCH_CBS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_SCH_CBS=y
 New value: # CONFIG_NET_SCH_CBS is not set
 
-Value of CONFIG_NET_SCH_ETF is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_SCH_ETF is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_SCH_ETF=y
 New value: # CONFIG_NET_SCH_ETF is not set
 
-Value of CONFIG_NET_SCH_TAPRIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_SCH_TAPRIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_SCH_TAPRIO=y
 New value: # CONFIG_NET_SCH_TAPRIO is not set
 
-Value of CONFIG_NET_SCH_MQPRIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_SCH_MQPRIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_SCH_MQPRIO=y
 New value: # CONFIG_NET_SCH_MQPRIO is not set
 
-Value of CONFIG_NET_CLS_FLOWER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_CLS_FLOWER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_CLS_FLOWER=y
 New value: # CONFIG_NET_CLS_FLOWER is not set
 
-Value of CONFIG_NET_ACT_GATE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_ACT_GATE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_ACT_GATE=y
 New value: # CONFIG_NET_ACT_GATE is not set
 
-Value of CONFIG_BT_BNEP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BT_BNEP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BT_BNEP=m
 New value: # CONFIG_BT_BNEP is not set
 
-Value of CONFIG_BT_HIDP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BT_HIDP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BT_HIDP=m
 New value: # CONFIG_BT_HIDP is not set
 
-Value of CONFIG_BT_MSFTEXT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BT_MSFTEXT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BT_MSFTEXT=y
 New value: # CONFIG_BT_MSFTEXT is not set
 
-Value of CONFIG_BT_AOSPEXT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BT_AOSPEXT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BT_AOSPEXT=y
 New value: # CONFIG_BT_AOSPEXT is not set
 
-Value of CONFIG_BT_HCIBTUSB is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BT_HCIBTUSB is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BT_HCIBTUSB=m
 New value: # CONFIG_BT_HCIBTUSB is not set
 
-Value of CONFIG_MAC80211_LEDS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MAC80211_LEDS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MAC80211_LEDS=y
 New value: # CONFIG_MAC80211_LEDS is not set
 
-Value of CONFIG_NET_9P is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NET_9P is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NET_9P=y
 New value: # CONFIG_NET_9P is not set
 
-Value of CONFIG_NFC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFC=y
 New value: # CONFIG_NFC is not set
 
-Value of CONFIG_VEXPRESS_CONFIG is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VEXPRESS_CONFIG is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VEXPRESS_CONFIG=y
 New value: # CONFIG_VEXPRESS_CONFIG is not set
 
-Value of CONFIG_MHI_BUS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MHI_BUS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MHI_BUS=y
 New value: # CONFIG_MHI_BUS is not set
 
-Value of CONFIG_ARM_SCMI_PROTOCOL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM_SCMI_PROTOCOL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM_SCMI_PROTOCOL=y
 New value: # CONFIG_ARM_SCMI_PROTOCOL is not set
 
-Value of CONFIG_IMX_SCMI_BBM_EXT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IMX_SCMI_BBM_EXT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IMX_SCMI_BBM_EXT=y
 New value: # CONFIG_IMX_SCMI_BBM_EXT is not set
 
-Value of CONFIG_ARM_SCPI_PROTOCOL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM_SCPI_PROTOCOL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM_SCPI_PROTOCOL=y
 New value: # CONFIG_ARM_SCPI_PROTOCOL is not set
 
-Value of CONFIG_GOOGLE_FIRMWARE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_GOOGLE_FIRMWARE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_GOOGLE_FIRMWARE=y
 New value: # CONFIG_GOOGLE_FIRMWARE is not set
 
-Value of CONFIG_GNSS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_GNSS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_GNSS=y
 New value: # CONFIG_GNSS is not set
 
-Value of CONFIG_ZRAM_DEF_COMP_LZ4 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ZRAM_DEF_COMP_LZ4 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_ZRAM_DEF_COMP_LZ4 is not set
 New value: CONFIG_ZRAM_DEF_COMP_LZ4=y
 
-Value of CONFIG_ZRAM_DEF_COMP_ZSTD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ZRAM_DEF_COMP_ZSTD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ZRAM_DEF_COMP_ZSTD=y
 New value: # CONFIG_ZRAM_DEF_COMP_ZSTD is not set
 
-Value of CONFIG_BLK_DEV_NBD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BLK_DEV_NBD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BLK_DEV_NBD=y
 New value: # CONFIG_BLK_DEV_NBD is not set
 
-Value of CONFIG_VIRTIO_BLK is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIRTIO_BLK is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIRTIO_BLK=y
 New value: # CONFIG_VIRTIO_BLK is not set
 
-Value of CONFIG_SRAM is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SRAM is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SRAM=y
 New value: # CONFIG_SRAM is not set
 
-Value of CONFIG_EEPROM_AT24 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_EEPROM_AT24 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_EEPROM_AT24=m
 New value: # CONFIG_EEPROM_AT24 is not set
 
-Value of CONFIG_EEPROM_AT25 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_EEPROM_AT25 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_EEPROM_AT25=m
 New value: # CONFIG_EEPROM_AT25 is not set
 
-Value of CONFIG_UACCE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_UACCE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_UACCE=y
 New value: # CONFIG_UACCE is not set
 
-Value of CONFIG_SCSI_SAS_ATA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SCSI_SAS_ATA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SCSI_SAS_ATA=y
 New value: # CONFIG_SCSI_SAS_ATA is not set
 
-Value of CONFIG_SCSI_HISI_SAS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SCSI_HISI_SAS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SCSI_HISI_SAS=y
 New value: # CONFIG_SCSI_HISI_SAS is not set
 
-Value of CONFIG_ATA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ATA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ATA=y
 New value: # CONFIG_ATA is not set
 
-Value of CONFIG_MD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MD=y
 New value: # CONFIG_MD is not set
 
-Value of CONFIG_MACVTAP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MACVTAP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MACVTAP=y
 New value: # CONFIG_MACVTAP is not set
 
-Value of CONFIG_VIRTIO_NET is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIRTIO_NET is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIRTIO_NET=y
 New value: # CONFIG_VIRTIO_NET is not set
 
-Value of CONFIG_MHI_NET is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MHI_NET is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MHI_NET=y
 New value: # CONFIG_MHI_NET is not set
 
-Value of CONFIG_REALTEK_PHY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_REALTEK_PHY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_REALTEK_PHY=y
 New value: # CONFIG_REALTEK_PHY is not set
 
-Value of CONFIG_REALTEK_PHY_HWMON is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_REALTEK_PHY_HWMON is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_REALTEK_PHY_HWMON=y
 New value: # CONFIG_REALTEK_PHY_HWMON is not set
 
-Value of CONFIG_MDIO_BITBANG is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MDIO_BITBANG is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MDIO_BITBANG=y
 New value: # CONFIG_MDIO_BITBANG is not set
 
-Value of CONFIG_MDIO_BCM_UNIMAC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MDIO_BCM_UNIMAC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MDIO_BCM_UNIMAC=y
 New value: # CONFIG_MDIO_BCM_UNIMAC is not set
 
-Value of CONFIG_MDIO_GPIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MDIO_GPIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MDIO_GPIO=y
 New value: # CONFIG_MDIO_GPIO is not set
 
-Value of CONFIG_MDIO_BUS_MUX_MULTIPLEXER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MDIO_BUS_MUX_MULTIPLEXER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MDIO_BUS_MUX_MULTIPLEXER=y
 New value: # CONFIG_MDIO_BUS_MUX_MULTIPLEXER is not set
 
-Value of CONFIG_MDIO_BUS_MUX_MMIOREG is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MDIO_BUS_MUX_MMIOREG is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MDIO_BUS_MUX_MMIOREG=y
 New value: # CONFIG_MDIO_BUS_MUX_MMIOREG is not set
 
-Value of CONFIG_PCS_XPCS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PCS_XPCS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_PCS_XPCS=y
 New value: # CONFIG_PCS_XPCS is not set
 
-Value of CONFIG_USB_PEGASUS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_PEGASUS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_PEGASUS=y
 New value: # CONFIG_USB_PEGASUS is not set
 
-Value of CONFIG_USB_RTL8150 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_RTL8150 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_RTL8150=y
 New value: # CONFIG_USB_RTL8150 is not set
 
-Value of CONFIG_USB_LAN78XX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_LAN78XX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_LAN78XX=y
 New value: # CONFIG_USB_LAN78XX is not set
 
-Value of CONFIG_USB_NET_DM9601 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_NET_DM9601 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_NET_DM9601=y
 New value: # CONFIG_USB_NET_DM9601 is not set
 
-Value of CONFIG_USB_NET_SR9800 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_NET_SR9800 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_NET_SR9800=y
 New value: # CONFIG_USB_NET_SR9800 is not set
 
-Value of CONFIG_USB_NET_SMSC75XX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_NET_SMSC75XX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_NET_SMSC75XX=y
 New value: # CONFIG_USB_NET_SMSC75XX is not set
 
-Value of CONFIG_USB_NET_SMSC95XX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_NET_SMSC95XX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_NET_SMSC95XX=y
 New value: # CONFIG_USB_NET_SMSC95XX is not set
 
-Value of CONFIG_USB_NET_PLUSB is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_NET_PLUSB is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_NET_PLUSB=y
 New value: # CONFIG_USB_NET_PLUSB is not set
 
-Value of CONFIG_USB_NET_MCS7830 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_NET_MCS7830 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_NET_MCS7830=y
 New value: # CONFIG_USB_NET_MCS7830 is not set
 
-Value of CONFIG_WWAN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_WWAN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_WWAN=y
 New value: # CONFIG_WWAN is not set
 
-Value of CONFIG_INPUT_MATRIXKMAP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_INPUT_MATRIXKMAP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_INPUT_MATRIXKMAP=y
 New value: # CONFIG_INPUT_MATRIXKMAP is not set
 
-Value of CONFIG_KEYBOARD_ADC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KEYBOARD_ADC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KEYBOARD_ADC=y
 New value: # CONFIG_KEYBOARD_ADC is not set
 
-Value of CONFIG_KEYBOARD_GPIO_POLLED is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KEYBOARD_GPIO_POLLED is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KEYBOARD_GPIO_POLLED=y
 New value: # CONFIG_KEYBOARD_GPIO_POLLED is not set
 
-Value of CONFIG_KEYBOARD_IMX_BBM_SCMI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_KEYBOARD_IMX_BBM_SCMI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_KEYBOARD_IMX_BBM_SCMI=y
 New value: # CONFIG_KEYBOARD_IMX_BBM_SCMI is not set
 
-Value of CONFIG_INPUT_UINPUT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_INPUT_UINPUT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_INPUT_UINPUT is not set
 New value: CONFIG_INPUT_UINPUT=y
 
-Value of CONFIG_INPUT_PWM_BEEPER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_INPUT_PWM_BEEPER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_INPUT_PWM_BEEPER=y
 New value: # CONFIG_INPUT_PWM_BEEPER is not set
 
-Value of CONFIG_INPUT_PWM_VIBRA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_INPUT_PWM_VIBRA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_INPUT_PWM_VIBRA=y
 New value: # CONFIG_INPUT_PWM_VIBRA is not set
 
-Value of CONFIG_SERIO_AMBAKMI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIO_AMBAKMI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIO_AMBAKMI=y
 New value: # CONFIG_SERIO_AMBAKMI is not set
 
-Value of CONFIG_SERIAL_AMBA_PL011 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_AMBA_PL011 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_AMBA_PL011=y
 New value: # CONFIG_SERIAL_AMBA_PL011 is not set
 
-Value of CONFIG_SERIAL_AMBA_PL011_CONSOLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_AMBA_PL011_CONSOLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_AMBA_PL011_CONSOLE=y
 New value: # CONFIG_SERIAL_AMBA_PL011_CONSOLE is not set
 
-Value of CONFIG_SERIAL_XILINX_PS_UART is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_XILINX_PS_UART is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_XILINX_PS_UART=y
 New value: # CONFIG_SERIAL_XILINX_PS_UART is not set
 
-Value of CONFIG_SERIAL_XILINX_PS_UART_CONSOLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_XILINX_PS_UART_CONSOLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_XILINX_PS_UART_CONSOLE=y
 New value: # CONFIG_SERIAL_XILINX_PS_UART_CONSOLE is not set
 
-Value of CONFIG_SERIAL_FSL_LPUART is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_FSL_LPUART is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_FSL_LPUART=y
 New value: # CONFIG_SERIAL_FSL_LPUART is not set
 
-Value of CONFIG_SERIAL_FSL_LPUART_CONSOLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_FSL_LPUART_CONSOLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_FSL_LPUART_CONSOLE=y
 New value: # CONFIG_SERIAL_FSL_LPUART_CONSOLE is not set
 
-Value of CONFIG_SERIAL_FSL_LINFLEXUART is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_FSL_LINFLEXUART is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_FSL_LINFLEXUART=y
 New value: # CONFIG_SERIAL_FSL_LINFLEXUART is not set
 
-Value of CONFIG_SERIAL_FSL_LINFLEXUART_CONSOLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_FSL_LINFLEXUART_CONSOLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_FSL_LINFLEXUART_CONSOLE=y
 New value: # CONFIG_SERIAL_FSL_LINFLEXUART_CONSOLE is not set
 
-Value of CONFIG_SERIAL_SPRD_CONSOLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SERIAL_SPRD_CONSOLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SERIAL_SPRD_CONSOLE=y
 New value: # CONFIG_SERIAL_SPRD_CONSOLE is not set
 
-Value of CONFIG_VIRTIO_CONSOLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIRTIO_CONSOLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIRTIO_CONSOLE=y
 New value: # CONFIG_VIRTIO_CONSOLE is not set
 
-Value of CONFIG_IPMI_HANDLER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IPMI_HANDLER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IPMI_HANDLER=y
 New value: # CONFIG_IPMI_HANDLER is not set
 
-Value of CONFIG_IPMI_DEVICE_INTERFACE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IPMI_DEVICE_INTERFACE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IPMI_DEVICE_INTERFACE=y
 New value: # CONFIG_IPMI_DEVICE_INTERFACE is not set
 
-Value of CONFIG_IPMI_SI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IPMI_SI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IPMI_SI=y
 New value: # CONFIG_IPMI_SI is not set
 
-Value of CONFIG_HW_RANDOM_VIRTIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HW_RANDOM_VIRTIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HW_RANDOM_VIRTIO=y
 New value: # CONFIG_HW_RANDOM_VIRTIO is not set
 
-Value of CONFIG_TCG_TPM is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TCG_TPM is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TCG_TPM=y
 New value: # CONFIG_TCG_TPM is not set
 
-Value of CONFIG_TCG_TIS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TCG_TIS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TCG_TIS=y
 New value: # CONFIG_TCG_TIS is not set
 
-Value of CONFIG_SPI_SPIDEV is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SPI_SPIDEV is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SPI_SPIDEV=y
 New value: # CONFIG_SPI_SPIDEV is not set
 
-Value of CONFIG_PTP_1588_CLOCK is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PTP_1588_CLOCK is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_PTP_1588_CLOCK=y
 New value: # CONFIG_PTP_1588_CLOCK is not set
 
-Value of CONFIG_GPIO_MAX732X is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_GPIO_MAX732X is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_GPIO_MAX732X=y
 New value: # CONFIG_GPIO_MAX732X is not set
 
-Value of CONFIG_GPIO_PCA953X is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_GPIO_PCA953X is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_GPIO_PCA953X=y
 New value: # CONFIG_GPIO_PCA953X is not set
 
-Value of CONFIG_GPIO_AGGREGATOR is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_GPIO_AGGREGATOR is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_GPIO_AGGREGATOR=y
 New value: # CONFIG_GPIO_AGGREGATOR is not set
 
-Value of CONFIG_BATTERY_SBS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BATTERY_SBS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BATTERY_SBS=m
 New value: # CONFIG_BATTERY_SBS is not set
 
-Value of CONFIG_BATTERY_BQ27XXX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BATTERY_BQ27XXX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BATTERY_BQ27XXX=y
 New value: # CONFIG_BATTERY_BQ27XXX is not set
 
-Value of CONFIG_BATTERY_MAX17042 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BATTERY_MAX17042 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BATTERY_MAX17042=m
 New value: # CONFIG_BATTERY_MAX17042 is not set
 
-Value of CONFIG_CHARGER_MANAGER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CHARGER_MANAGER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CHARGER_MANAGER=y
 New value: # CONFIG_CHARGER_MANAGER is not set
 
-Value of CONFIG_SENSORS_ARM_SCMI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_ARM_SCMI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_ARM_SCMI=y
 New value: # CONFIG_SENSORS_ARM_SCMI is not set
 
-Value of CONFIG_SENSORS_ARM_SCPI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_ARM_SCPI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_ARM_SCPI=y
 New value: # CONFIG_SENSORS_ARM_SCPI is not set
 
-Value of CONFIG_SENSORS_GPIO_FAN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_GPIO_FAN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_GPIO_FAN=y
 New value: # CONFIG_SENSORS_GPIO_FAN is not set
 
-Value of CONFIG_SENSORS_JC42 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_JC42 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_JC42=m
 New value: # CONFIG_SENSORS_JC42 is not set
 
-Value of CONFIG_SENSORS_LM75 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_LM75 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_LM75=m
 New value: # CONFIG_SENSORS_LM75 is not set
 
-Value of CONFIG_SENSORS_LM90 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_LM90 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_LM90=m
 New value: # CONFIG_SENSORS_LM90 is not set
 
-Value of CONFIG_SENSORS_PWM_FAN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_PWM_FAN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_PWM_FAN=m
 New value: # CONFIG_SENSORS_PWM_FAN is not set
 
-Value of CONFIG_SENSORS_INA2XX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_INA2XX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_INA2XX=m
 New value: # CONFIG_SENSORS_INA2XX is not set
 
-Value of CONFIG_SENSORS_INA3221 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_INA3221 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_INA3221=m
 New value: # CONFIG_SENSORS_INA3221 is not set
 
-Value of CONFIG_MEDIA_SUPPORT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MEDIA_SUPPORT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MEDIA_SUPPORT=y
 New value: # CONFIG_MEDIA_SUPPORT is not set
 
-Value of CONFIG_VIDEO_IMX219 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIDEO_IMX219 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIDEO_IMX219=m
 New value: # CONFIG_VIDEO_IMX219 is not set
 
-Value of CONFIG_VIDEO_IMX412 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIDEO_IMX412 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIDEO_IMX412=m
 New value: # CONFIG_VIDEO_IMX412 is not set
 
-Value of CONFIG_VIDEO_OV5640 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIDEO_OV5640 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIDEO_OV5640=m
 New value: # CONFIG_VIDEO_OV5640 is not set
 
-Value of CONFIG_VIDEO_OV5645 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIDEO_OV5645 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIDEO_OV5645=m
 New value: # CONFIG_VIDEO_OV5645 is not set
 
-Value of CONFIG_DRM_MALI_DISPLAY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_DRM_MALI_DISPLAY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_DRM_MALI_DISPLAY=y
 New value: # CONFIG_DRM_MALI_DISPLAY is not set
 
-Value of CONFIG_DRM_KOMEDA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_DRM_KOMEDA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_DRM_KOMEDA=y
 New value: # CONFIG_DRM_KOMEDA is not set
 
-Value of CONFIG_SND_ALOOP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_ALOOP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_ALOOP=m
 New value: # CONFIG_SND_ALOOP is not set
 
-Value of CONFIG_SND_SOC_FSL_ASRC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_ASRC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_ASRC=m
 New value: # CONFIG_SND_SOC_FSL_ASRC is not set
 
-Value of CONFIG_SND_SOC_FSL_SAI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_SAI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_SAI=m
 New value: # CONFIG_SND_SOC_FSL_SAI is not set
 
-Value of CONFIG_SND_SOC_FSL_AUDMIX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_AUDMIX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_AUDMIX=m
 New value: # CONFIG_SND_SOC_FSL_AUDMIX is not set
 
-Value of CONFIG_SND_SOC_FSL_SSI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_SSI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_SSI=m
 New value: # CONFIG_SND_SOC_FSL_SSI is not set
 
-Value of CONFIG_SND_SOC_FSL_SPDIF is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_SPDIF is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_SPDIF=m
 New value: # CONFIG_SND_SOC_FSL_SPDIF is not set
 
-Value of CONFIG_SND_SOC_FSL_ESAI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_ESAI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_ESAI=m
 New value: # CONFIG_SND_SOC_FSL_ESAI is not set
 
-Value of CONFIG_SND_SOC_FSL_MICFIL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_MICFIL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_MICFIL=m
 New value: # CONFIG_SND_SOC_FSL_MICFIL is not set
 
-Value of CONFIG_SND_SOC_FSL_EASRC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_FSL_EASRC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_FSL_EASRC=m
 New value: # CONFIG_SND_SOC_FSL_EASRC is not set
 
-Value of CONFIG_SND_SOC_IMX_AUDMUX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_IMX_AUDMUX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_IMX_AUDMUX=m
 New value: # CONFIG_SND_SOC_IMX_AUDMUX is not set
 
-Value of CONFIG_SND_SOC_ADAU7002 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_ADAU7002 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_ADAU7002=m
 New value: # CONFIG_SND_SOC_ADAU7002 is not set
 
-Value of CONFIG_SND_SOC_AK4613 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_AK4613 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_AK4613=m
 New value: # CONFIG_SND_SOC_AK4613 is not set
 
-Value of CONFIG_SND_SOC_AK4619 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_AK4619 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_AK4619=m
 New value: # CONFIG_SND_SOC_AK4619 is not set
 
-Value of CONFIG_SND_SOC_BT_SCO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_BT_SCO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_BT_SCO=m
 New value: # CONFIG_SND_SOC_BT_SCO is not set
 
-Value of CONFIG_SND_SOC_DA7213 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_DA7213 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_DA7213=m
 New value: # CONFIG_SND_SOC_DA7213 is not set
 
-Value of CONFIG_SND_SOC_DMIC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_DMIC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_DMIC=m
 New value: # CONFIG_SND_SOC_DMIC is not set
 
-Value of CONFIG_SND_SOC_ES7134 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_ES7134 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_ES7134=m
 New value: # CONFIG_SND_SOC_ES7134 is not set
 
-Value of CONFIG_SND_SOC_ES7241 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_ES7241 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_ES7241=m
 New value: # CONFIG_SND_SOC_ES7241 is not set
 
-Value of CONFIG_SND_SOC_ES8316 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_ES8316 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_ES8316=m
 New value: # CONFIG_SND_SOC_ES8316 is not set
 
-Value of CONFIG_SND_SOC_GTM601 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_GTM601 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_GTM601=m
 New value: # CONFIG_SND_SOC_GTM601 is not set
 
-Value of CONFIG_SND_SOC_MAX98357A is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_MAX98357A is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_MAX98357A=m
 New value: # CONFIG_SND_SOC_MAX98357A is not set
 
-Value of CONFIG_SND_SOC_MAX98927 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_MAX98927 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_MAX98927=m
 New value: # CONFIG_SND_SOC_MAX98927 is not set
 
-Value of CONFIG_SND_SOC_MAX98390 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_MAX98390 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_MAX98390=m
 New value: # CONFIG_SND_SOC_MAX98390 is not set
 
-Value of CONFIG_SND_SOC_MSM8916_WCD_DIGITAL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_MSM8916_WCD_DIGITAL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_MSM8916_WCD_DIGITAL=m
 New value: # CONFIG_SND_SOC_MSM8916_WCD_DIGITAL is not set
 
-Value of CONFIG_SND_SOC_PCM3168A_I2C is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_PCM3168A_I2C is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_PCM3168A_I2C=m
 New value: # CONFIG_SND_SOC_PCM3168A_I2C is not set
 
-Value of CONFIG_SND_SOC_RT5640 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_RT5640 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_RT5640=m
 New value: # CONFIG_SND_SOC_RT5640 is not set
 
-Value of CONFIG_SND_SOC_RT5659 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_RT5659 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_RT5659=m
 New value: # CONFIG_SND_SOC_RT5659 is not set
 
-Value of CONFIG_SND_SOC_SGTL5000 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_SGTL5000 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_SGTL5000=m
 New value: # CONFIG_SND_SOC_SGTL5000 is not set
 
-Value of CONFIG_SND_SOC_SIMPLE_AMPLIFIER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_SIMPLE_AMPLIFIER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_SIMPLE_AMPLIFIER=y
 New value: # CONFIG_SND_SOC_SIMPLE_AMPLIFIER is not set
 
-Value of CONFIG_SND_SOC_SIMPLE_MUX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_SIMPLE_MUX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_SIMPLE_MUX=m
 New value: # CONFIG_SND_SOC_SIMPLE_MUX is not set
 
-Value of CONFIG_SND_SOC_SPDIF is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_SPDIF is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_SPDIF=m
 New value: # CONFIG_SND_SOC_SPDIF is not set
 
-Value of CONFIG_SND_SOC_TAS2552 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_TAS2552 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_TAS2552=m
 New value: # CONFIG_SND_SOC_TAS2552 is not set
 
-Value of CONFIG_SND_SOC_TAS571X is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_TAS571X is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_TAS571X=m
 New value: # CONFIG_SND_SOC_TAS571X is not set
 
-Value of CONFIG_SND_SOC_TLV320AIC31XX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_TLV320AIC31XX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_TLV320AIC31XX=m
 New value: # CONFIG_SND_SOC_TLV320AIC31XX is not set
 
-Value of CONFIG_SND_SOC_TLV320AIC32X4_I2C is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_TLV320AIC32X4_I2C is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_TLV320AIC32X4_I2C=m
 New value: # CONFIG_SND_SOC_TLV320AIC32X4_I2C is not set
 
-Value of CONFIG_SND_SOC_TLV320AIC3X_I2C is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_TLV320AIC3X_I2C is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_TLV320AIC3X_I2C=m
 New value: # CONFIG_SND_SOC_TLV320AIC3X_I2C is not set
 
-Value of CONFIG_SND_SOC_TS3A227E is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_TS3A227E is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_TS3A227E=m
 New value: # CONFIG_SND_SOC_TS3A227E is not set
 
-Value of CONFIG_SND_SOC_UMS9230_DIGITAL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_UMS9230_DIGITAL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_UMS9230_DIGITAL=y
 New value: # CONFIG_SND_SOC_UMS9230_DIGITAL is not set
 
-Value of CONFIG_SND_SOC_WM8524 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_WM8524 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_WM8524=m
 New value: # CONFIG_SND_SOC_WM8524 is not set
 
-Value of CONFIG_SND_SOC_WM8904 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_WM8904 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_WM8904=m
 New value: # CONFIG_SND_SOC_WM8904 is not set
 
-Value of CONFIG_SND_SOC_WM8960 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_WM8960 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_WM8960=m
 New value: # CONFIG_SND_SOC_WM8960 is not set
 
-Value of CONFIG_SND_SOC_WM8962 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_WM8962 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_WM8962=m
 New value: # CONFIG_SND_SOC_WM8962 is not set
 
-Value of CONFIG_SND_SOC_WM8978 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_WM8978 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_WM8978=m
 New value: # CONFIG_SND_SOC_WM8978 is not set
 
-Value of CONFIG_SND_SOC_MT6357 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_MT6357 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_MT6357=m
 New value: # CONFIG_SND_SOC_MT6357 is not set
 
-Value of CONFIG_SND_SOC_MT6358 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_MT6358 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_MT6358=m
 New value: # CONFIG_SND_SOC_MT6358 is not set
 
-Value of CONFIG_SND_SOC_NAU8822 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_NAU8822 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_NAU8822=m
 New value: # CONFIG_SND_SOC_NAU8822 is not set
 
-Value of CONFIG_SND_SOC_LPASS_WSA_MACRO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_LPASS_WSA_MACRO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_LPASS_WSA_MACRO=m
 New value: # CONFIG_SND_SOC_LPASS_WSA_MACRO is not set
 
-Value of CONFIG_SND_SOC_LPASS_VA_MACRO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_LPASS_VA_MACRO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_LPASS_VA_MACRO=m
 New value: # CONFIG_SND_SOC_LPASS_VA_MACRO is not set
 
-Value of CONFIG_SND_SOC_LPASS_RX_MACRO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_LPASS_RX_MACRO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_LPASS_RX_MACRO=m
 New value: # CONFIG_SND_SOC_LPASS_RX_MACRO is not set
 
-Value of CONFIG_SND_SOC_LPASS_TX_MACRO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SOC_LPASS_TX_MACRO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SOC_LPASS_TX_MACRO=m
 New value: # CONFIG_SND_SOC_LPASS_TX_MACRO is not set
 
-Value of CONFIG_SND_SIMPLE_CARD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_SIMPLE_CARD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_SIMPLE_CARD=m
 New value: # CONFIG_SND_SIMPLE_CARD is not set
 
-Value of CONFIG_SND_AUDIO_GRAPH_CARD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_AUDIO_GRAPH_CARD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_AUDIO_GRAPH_CARD=m
 New value: # CONFIG_SND_AUDIO_GRAPH_CARD is not set
 
-Value of CONFIG_SND_AUDIO_GRAPH_CARD2 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SND_AUDIO_GRAPH_CARD2 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SND_AUDIO_GRAPH_CARD2=m
 New value: # CONFIG_SND_AUDIO_GRAPH_CARD2 is not set
 
-Value of CONFIG_HID_A4TECH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_A4TECH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_A4TECH=y
 New value: # CONFIG_HID_A4TECH is not set
 
-Value of CONFIG_HID_APPLE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_APPLE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_APPLE=y
 New value: # CONFIG_HID_APPLE is not set
 
-Value of CONFIG_HID_BELKIN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_BELKIN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_BELKIN=y
 New value: # CONFIG_HID_BELKIN is not set
 
-Value of CONFIG_HID_CHERRY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_CHERRY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_CHERRY=y
 New value: # CONFIG_HID_CHERRY is not set
 
-Value of CONFIG_HID_CHICONY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_CHICONY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_CHICONY=y
 New value: # CONFIG_HID_CHICONY is not set
 
-Value of CONFIG_HID_CYPRESS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_CYPRESS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_CYPRESS=y
 New value: # CONFIG_HID_CYPRESS is not set
 
-Value of CONFIG_HID_EZKEY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_EZKEY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_EZKEY=y
 New value: # CONFIG_HID_EZKEY is not set
 
-Value of CONFIG_HID_ITE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_ITE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_ITE=y
 New value: # CONFIG_HID_ITE is not set
 
-Value of CONFIG_HID_KENSINGTON is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_KENSINGTON is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_KENSINGTON=y
 New value: # CONFIG_HID_KENSINGTON is not set
 
-Value of CONFIG_HID_LOGITECH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_LOGITECH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_LOGITECH=m
 New value: # CONFIG_HID_LOGITECH is not set
 
-Value of CONFIG_HID_REDRAGON is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_REDRAGON is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_REDRAGON=y
 New value: # CONFIG_HID_REDRAGON is not set
 
-Value of CONFIG_HID_MONTEREY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_MONTEREY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_MONTEREY=y
 New value: # CONFIG_HID_MONTEREY is not set
 
-Value of CONFIG_HID_MULTITOUCH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HID_MULTITOUCH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HID_MULTITOUCH=m
 New value: # CONFIG_HID_MULTITOUCH is not set
 
-Value of CONFIG_I2C_HID_OF is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_I2C_HID_OF is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_I2C_HID_OF=m
 New value: # CONFIG_I2C_HID_OF is not set
 
-Value of CONFIG_I2C_HID_OF_ELAN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_I2C_HID_OF_ELAN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_I2C_HID_OF_ELAN=m
 New value: # CONFIG_I2C_HID_OF_ELAN is not set
 
-Value of CONFIG_USB_XHCI_HCD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_XHCI_HCD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_XHCI_HCD=y
 New value: # CONFIG_USB_XHCI_HCD is not set
 
-Value of CONFIG_USB_EHCI_HCD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_EHCI_HCD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_EHCI_HCD=y
 New value: # CONFIG_USB_EHCI_HCD is not set
 
-Value of CONFIG_USB_OHCI_HCD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_OHCI_HCD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_OHCI_HCD=y
 New value: # CONFIG_USB_OHCI_HCD is not set
 
-Value of CONFIG_USB_SERIAL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_SERIAL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_SERIAL=m
 New value: # CONFIG_USB_SERIAL is not set
 
-Value of CONFIG_USB_HSIC_USB3503 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_HSIC_USB3503 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_HSIC_USB3503=y
 New value: # CONFIG_USB_HSIC_USB3503 is not set
 
-Value of CONFIG_USB_ONBOARD_DEV is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_ONBOARD_DEV is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_ONBOARD_DEV=m
 New value: # CONFIG_USB_ONBOARD_DEV is not set
 
-Value of CONFIG_USB_SNP_UDC_PLAT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_SNP_UDC_PLAT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_SNP_UDC_PLAT=y
 New value: # CONFIG_USB_SNP_UDC_PLAT is not set
 
-Value of CONFIG_USB_BDC_UDC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_BDC_UDC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_BDC_UDC=y
 New value: # CONFIG_USB_BDC_UDC is not set
 
-Value of CONFIG_USB_CONFIGFS_OBEX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_CONFIGFS_OBEX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_CONFIGFS_OBEX=y
 New value: # CONFIG_USB_CONFIGFS_OBEX is not set
 
-Value of CONFIG_USB_CONFIGFS_ECM_SUBSET is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_CONFIGFS_ECM_SUBSET is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_CONFIGFS_ECM_SUBSET=y
 New value: # CONFIG_USB_CONFIGFS_ECM_SUBSET is not set
 
-Value of CONFIG_USB_CONFIGFS_RNDIS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_CONFIGFS_RNDIS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_CONFIGFS_RNDIS=y
 New value: # CONFIG_USB_CONFIGFS_RNDIS is not set
 
-Value of CONFIG_USB_CONFIGFS_EEM is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_USB_CONFIGFS_EEM is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_USB_CONFIGFS_EEM=y
 New value: # CONFIG_USB_CONFIGFS_EEM is not set
 
-Value of CONFIG_TYPEC_TCPCI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_TCPCI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_TCPCI=y
 New value: # CONFIG_TYPEC_TCPCI is not set
 
-Value of CONFIG_TYPEC_FUSB302 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_FUSB302 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_FUSB302=y
 New value: # CONFIG_TYPEC_FUSB302 is not set
 
-Value of CONFIG_TYPEC_UCSI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_UCSI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_UCSI=y
 New value: # CONFIG_TYPEC_UCSI is not set
 
-Value of CONFIG_TYPEC_MUX_FSA4480 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_MUX_FSA4480 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_MUX_FSA4480=m
 New value: # CONFIG_TYPEC_MUX_FSA4480 is not set
 
-Value of CONFIG_TYPEC_MUX_GPIO_SBU is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_MUX_GPIO_SBU is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_MUX_GPIO_SBU=m
 New value: # CONFIG_TYPEC_MUX_GPIO_SBU is not set
 
-Value of CONFIG_TYPEC_MUX_NB7VPQ904M is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_MUX_NB7VPQ904M is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_MUX_NB7VPQ904M=m
 New value: # CONFIG_TYPEC_MUX_NB7VPQ904M is not set
 
-Value of CONFIG_TYPEC_MUX_WCD939X_USBSS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_MUX_WCD939X_USBSS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_MUX_WCD939X_USBSS=m
 New value: # CONFIG_TYPEC_MUX_WCD939X_USBSS is not set
 
-Value of CONFIG_TYPEC_DP_ALTMODE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TYPEC_DP_ALTMODE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TYPEC_DP_ALTMODE=m
 New value: # CONFIG_TYPEC_DP_ALTMODE is not set
 
-Value of CONFIG_SCSI_UFSHCD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SCSI_UFSHCD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SCSI_UFSHCD=y
 New value: # CONFIG_SCSI_UFSHCD is not set
 
-Value of CONFIG_DMABUF_HEAPS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_DMABUF_HEAPS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_DMABUF_HEAPS is not set
 New value: CONFIG_DMABUF_HEAPS=y
 
-Value of CONFIG_VFIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VFIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VFIO=y
 New value: # CONFIG_VFIO is not set
 
-Value of CONFIG_VIRTIO_BALLOON is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIRTIO_BALLOON is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIRTIO_BALLOON=y
 New value: # CONFIG_VIRTIO_BALLOON is not set
 
-Value of CONFIG_VIRTIO_MMIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VIRTIO_MMIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VIRTIO_MMIO=y
 New value: # CONFIG_VIRTIO_MMIO is not set
 
-Value of CONFIG_CLK_VEXPRESS_OSC is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CLK_VEXPRESS_OSC is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CLK_VEXPRESS_OSC=y
 New value: # CONFIG_CLK_VEXPRESS_OSC is not set
 
-Value of CONFIG_COMMON_CLK_SCMI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_COMMON_CLK_SCMI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_COMMON_CLK_SCMI=y
 New value: # CONFIG_COMMON_CLK_SCMI is not set
 
-Value of CONFIG_COMMON_CLK_SCPI is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_COMMON_CLK_SCPI is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_COMMON_CLK_SCPI=y
 New value: # CONFIG_COMMON_CLK_SCPI is not set
 
-Value of CONFIG_COMMON_CLK_CS2000_CP is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_COMMON_CLK_CS2000_CP is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_COMMON_CLK_CS2000_CP=y
 New value: # CONFIG_COMMON_CLK_CS2000_CP is not set
 
-Value of CONFIG_COMMON_CLK_XGENE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_COMMON_CLK_XGENE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_COMMON_CLK_XGENE=y
 New value: # CONFIG_COMMON_CLK_XGENE is not set
 
-Value of CONFIG_COMMON_CLK_RS9_PCIE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_COMMON_CLK_RS9_PCIE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_COMMON_CLK_RS9_PCIE=y
 New value: # CONFIG_COMMON_CLK_RS9_PCIE is not set
 
-Value of CONFIG_COMMON_CLK_VC3 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_COMMON_CLK_VC3 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_COMMON_CLK_VC3=y
 New value: # CONFIG_COMMON_CLK_VC3 is not set
 
-Value of CONFIG_COMMON_CLK_VC5 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_COMMON_CLK_VC5 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_COMMON_CLK_VC5=y
 New value: # CONFIG_COMMON_CLK_VC5 is not set
 
-Value of CONFIG_IOMMU_IO_PGTABLE_DART is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IOMMU_IO_PGTABLE_DART is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IOMMU_IO_PGTABLE_DART=y
 New value: # CONFIG_IOMMU_IO_PGTABLE_DART is not set
 
-Value of CONFIG_ARM_SMMU is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM_SMMU is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM_SMMU=y
 New value: # CONFIG_ARM_SMMU is not set
 
-Value of CONFIG_ARM_SMMU_V3 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM_SMMU_V3 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ARM_SMMU_V3=y
 New value: # CONFIG_ARM_SMMU_V3 is not set
 
-Value of CONFIG_EXTCON_PTN5150 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_EXTCON_PTN5150 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_EXTCON_PTN5150=m
 New value: # CONFIG_EXTCON_PTN5150 is not set
 
-Value of CONFIG_EXTCON_USB_GPIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_EXTCON_USB_GPIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_EXTCON_USB_GPIO=y
 New value: # CONFIG_EXTCON_USB_GPIO is not set
 
-Value of CONFIG_MAX9611 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MAX9611 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MAX9611=m
 New value: # CONFIG_MAX9611 is not set
 
-Value of CONFIG_TI_ADS1015 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TI_ADS1015 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TI_ADS1015=m
 New value: # CONFIG_TI_ADS1015 is not set
 
-Value of CONFIG_IIO_ST_LSM6DSX is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IIO_ST_LSM6DSX is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IIO_ST_LSM6DSX=m
 New value: # CONFIG_IIO_ST_LSM6DSX is not set
 
-Value of CONFIG_IIO_SPRD_SHUB_LIGHT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IIO_SPRD_SHUB_LIGHT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IIO_SPRD_SHUB_LIGHT=y
 New value: # CONFIG_IIO_SPRD_SHUB_LIGHT is not set
 
-Value of CONFIG_SENSORS_ISL29018 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SENSORS_ISL29018 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SENSORS_ISL29018=m
 New value: # CONFIG_SENSORS_ISL29018 is not set
 
-Value of CONFIG_VCNL4000 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_VCNL4000 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_VCNL4000=m
 New value: # CONFIG_VCNL4000 is not set
 
-Value of CONFIG_IIO_SPRD_SHUB_COMPASS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IIO_SPRD_SHUB_COMPASS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IIO_SPRD_SHUB_COMPASS=y
 New value: # CONFIG_IIO_SPRD_SHUB_COMPASS is not set
 
-Value of CONFIG_IIO_SPRD_SHUB_MAGN is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IIO_SPRD_SHUB_MAGN is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IIO_SPRD_SHUB_MAGN=y
 New value: # CONFIG_IIO_SPRD_SHUB_MAGN is not set
 
-Value of CONFIG_IIO_ST_MAGN_3AXIS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IIO_ST_MAGN_3AXIS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IIO_ST_MAGN_3AXIS=m
 New value: # CONFIG_IIO_ST_MAGN_3AXIS is not set
 
-Value of CONFIG_MPL3115 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MPL3115 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MPL3115=m
 New value: # CONFIG_MPL3115 is not set
 
-Value of CONFIG_IIO_SPRD_SHUB_PROXIMITY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_IIO_SPRD_SHUB_PROXIMITY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_IIO_SPRD_SHUB_PROXIMITY=y
 New value: # CONFIG_IIO_SPRD_SHUB_PROXIMITY is not set
 
-Value of CONFIG_ARM_PMU is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ARM_PMU is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_ARM_PMU is not set
 New value: CONFIG_ARM_PMU=y
 
-Value of CONFIG_ANDROID_BINDERFS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ANDROID_BINDERFS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_ANDROID_BINDERFS is not set
 New value: CONFIG_ANDROID_BINDERFS=y
 
-Value of CONFIG_STM is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_STM is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_STM=y
 New value: # CONFIG_STM is not set
 
-Value of CONFIG_TEE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_TEE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_TEE=y
 New value: # CONFIG_TEE is not set
 
-Value of CONFIG_OPTEE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_OPTEE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_OPTEE=y
 New value: # CONFIG_OPTEE is not set
 
-Value of CONFIG_MUX_GPIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MUX_GPIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MUX_GPIO=y
 New value: # CONFIG_MUX_GPIO is not set
 
-Value of CONFIG_MUX_MMIO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MUX_MMIO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MUX_MMIO=y
 New value: # CONFIG_MUX_MMIO is not set
 
-Value of CONFIG_BTRFS_FS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BTRFS_FS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BTRFS_FS=y
 New value: # CONFIG_BTRFS_FS is not set
 
-Value of CONFIG_BTRFS_FS_POSIX_ACL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BTRFS_FS_POSIX_ACL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BTRFS_FS_POSIX_ACL=y
 New value: # CONFIG_BTRFS_FS_POSIX_ACL is not set
 
-Value of CONFIG_FANOTIFY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_FANOTIFY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_FANOTIFY=y
 New value: # CONFIG_FANOTIFY is not set
 
-Value of CONFIG_FANOTIFY_ACCESS_PERMISSIONS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_FANOTIFY_ACCESS_PERMISSIONS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_FANOTIFY_ACCESS_PERMISSIONS=y
 New value: # CONFIG_FANOTIFY_ACCESS_PERMISSIONS is not set
 
-Value of CONFIG_QUOTA is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_QUOTA is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_QUOTA=y
 New value: # CONFIG_QUOTA is not set
 
-Value of CONFIG_AUTOFS_FS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_AUTOFS_FS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_AUTOFS_FS=y
 New value: # CONFIG_AUTOFS_FS is not set
 
-Value of CONFIG_CUSE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CUSE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CUSE=y
 New value: # CONFIG_CUSE is not set
 
-Value of CONFIG_HUGETLBFS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_HUGETLBFS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_HUGETLBFS=y
 New value: # CONFIG_HUGETLBFS is not set
 
-Value of CONFIG_SQUASHFS_XZ is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SQUASHFS_XZ is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_SQUASHFS_XZ is not set
 New value: CONFIG_SQUASHFS_XZ=y
 
-Value of CONFIG_SQUASHFS_ZSTD is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SQUASHFS_ZSTD is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_SQUASHFS_ZSTD is not set
 New value: CONFIG_SQUASHFS_ZSTD=y
 
-Value of CONFIG_PSTORE_PMSG is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PSTORE_PMSG is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_PSTORE_PMSG=y
 New value: # CONFIG_PSTORE_PMSG is not set
 
-Value of CONFIG_PSTORE_BLK is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_PSTORE_BLK is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_PSTORE_BLK=y
 New value: # CONFIG_PSTORE_BLK is not set
 
-Value of CONFIG_NFS_FS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFS_FS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFS_FS=y
 New value: # CONFIG_NFS_FS is not set
 
-Value of CONFIG_NFS_V4 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFS_V4 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFS_V4=y
 New value: # CONFIG_NFS_V4 is not set
 
-Value of CONFIG_NFS_V4_2 is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_NFS_V4_2 is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_NFS_V4_2=y
 New value: # CONFIG_NFS_V4_2 is not set
 
-Value of CONFIG_ROOT_NFS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_ROOT_NFS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_ROOT_NFS=y
 New value: # CONFIG_ROOT_NFS is not set
 
-Value of CONFIG_9P_FS is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_9P_FS is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_9P_FS=y
 New value: # CONFIG_9P_FS is not set
 
-Value of CONFIG_CRYPTO_USER is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CRYPTO_USER is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CRYPTO_USER=y
 New value: # CONFIG_CRYPTO_USER is not set
 
-Value of CONFIG_CRYPTO_DH is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CRYPTO_DH is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CRYPTO_DH=y
 New value: # CONFIG_CRYPTO_DH is not set
 
-Value of CONFIG_CRYPTO_DES is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CRYPTO_DES is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CRYPTO_DES=y
 New value: # CONFIG_CRYPTO_DES is not set
 
-Value of CONFIG_CRYPTO_DEFLATE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CRYPTO_DEFLATE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CRYPTO_DEFLATE=y
 New value: # CONFIG_CRYPTO_DEFLATE is not set
 
-Value of CONFIG_CRYPTO_LZO is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CRYPTO_LZO is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CRYPTO_LZO=y
 New value: # CONFIG_CRYPTO_LZO is not set
 
-Value of CONFIG_CRYPTO_DEV_CCREE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CRYPTO_DEV_CCREE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CRYPTO_DEV_CCREE=y
 New value: # CONFIG_CRYPTO_DEV_CCREE is not set
 
-Value of CONFIG_CRYPTO_DEV_AMLOGIC_GXL is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CRYPTO_DEV_AMLOGIC_GXL is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CRYPTO_DEV_AMLOGIC_GXL=m
 New value: # CONFIG_CRYPTO_DEV_AMLOGIC_GXL is not set
 
-Value of CONFIG_CONSOLE_LOGLEVEL_DEFAULT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CONSOLE_LOGLEVEL_DEFAULT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CONSOLE_LOGLEVEL_DEFAULT=8
 New value: CONFIG_CONSOLE_LOGLEVEL_DEFAULT=4
 
-Value of CONFIG_BOOT_PRINTK_DELAY is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_BOOT_PRINTK_DELAY is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_BOOT_PRINTK_DELAY=y
 New value: # CONFIG_BOOT_PRINTK_DELAY is not set
 
-Value of CONFIG_DEBUG_INFO_NONE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_DEBUG_INFO_NONE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: # CONFIG_DEBUG_INFO_NONE is not set
 New value: CONFIG_DEBUG_INFO_NONE=y
 
-Value of CONFIG_DEBUG_INFO_REDUCED is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_DEBUG_INFO_REDUCED is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_DEBUG_INFO_REDUCED=y
 New value: # CONFIG_DEBUG_INFO_REDUCED is not set
 
-Value of CONFIG_SLUB_DEBUG is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_SLUB_DEBUG is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_SLUB_DEBUG=y
 New value: # CONFIG_SLUB_DEBUG is not set
 
-Value of CONFIG_DEBUG_MEMORY_INIT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_DEBUG_MEMORY_INIT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_DEBUG_MEMORY_INIT=y
 New value: # CONFIG_DEBUG_MEMORY_INIT is not set
 
-Value of CONFIG_RCU_TRACE is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_RCU_TRACE is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_RCU_TRACE=y
 New value: # CONFIG_RCU_TRACE is not set
 
-Value of CONFIG_CORESIGHT is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_CORESIGHT is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_CORESIGHT=m
 New value: # CONFIG_CORESIGHT is not set
 
-Value of CONFIG_MEMTEST is redefined by fragment /home/dakoda/.hermes/cache/scratch/kernel-trim.config:
+Value of CONFIG_MEMTEST is redefined by fragment $SCRATCH/kernel-trim.config:
 Previous value: CONFIG_MEMTEST=y
 New value: # CONFIG_MEMTEST is not set
 

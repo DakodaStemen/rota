@@ -2,7 +2,7 @@
 
 Boots the **real built Rotate OS SD image** (`build/out/image/rotate-os.img`, root = `/dev/vda3`) under QEMU TCG. The harness creates no filesystem and formats nothing (no loop mounts, no sudo): the image is used through a qcow2 copy-on-write overlay.
 
-    cd /home/dakoda/Projects/rotate-os/qemu && ./smoke-test.sh      # prepares + boots + checks; exit 0 = pass
+    cd qemu && ./smoke-test.sh      # prepares + boots + checks; exit 0 = pass
 
 ## Result of the last run: SMOKE PASS (exit 0)
 Full output: `artifacts/smoke-run.log`; serial transcript `artifacts/serial.log`; guest check `artifacts/guest-check.log`; QEMU log `artifacts/qemu.log`; `artifacts/prepare.log`; screendump `artifacts/screendump-720.png`.
@@ -18,7 +18,7 @@ Full output: `artifacts/smoke-run.log`; serial transcript `artifacts/serial.log`
 | virtio-net | `RV_PASS net_virtio` |
 | source image untouched | `PASS raw image size/mtime unchanged`; `cmp` of pinned base vs `rotate-os.img` identical after the run |
 
-**Boot time (measured):** `BOOT_SECONDS=40` (serial socket connect to `login:` prompt); guest `uptime=43s` when the check ran; whole `smoke-test.sh` 57 s. Host: 16 cores, QEMU 10.2.1, TCG `-cpu max -smp 4`. An earlier run on the same harness took 169 s to login / 391 s total while another agent's `build.sh` was running on the host; 40 s is the idle-host number. In both runs `iwd.service` fails (no Wi-Fi hardware in the VM; expected).
+**Boot time (measured):** `BOOT_SECONDS=40` (serial socket connect to `login:` prompt); guest `uptime=43s` when the check ran; whole `smoke-test.sh` 57 s. Host: 16 cores, QEMU 10.2.1, TCG `-cpu max -smp 4`. An earlier run on the same harness took 169 s to login / 391 s total while another `build.sh` was running on the host; 40 s is the idle-host number. In both runs `iwd.service` fails (no Wi-Fi hardware in the VM; expected).
 
 ## How it boots without formatting
 - `prepare-vm.sh` (run by `smoke-test.sh`, recreates everything each run):

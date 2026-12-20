@@ -2,6 +2,7 @@
 # Stage rootfs: verified ALARM aarch64 tarball -> extracted as root -> trimmed/configured inside
 # systemd-nspawn (qemu-user binfmt) -> out/rootfs/rootfs.tar.zst. Kernel-independent: modules, kernel and
 # firmware-initrd are added by the image stage. Needs sudo.
+# shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 TB="$ROOT/$ALARM_TARBALL"
 RD="$B/rootfs"
@@ -26,13 +27,18 @@ sudo install -m644 "$OUT/uboot/pm_bootcode.bin" "$R/usr/lib/firmware/sprd/pm_boo
 sudo install -m755 "$RD/chroot-setup.sh" "$R/root/chroot-setup.sh"
 # self-test helpers (built by tools/build-gles-test.sh: GLES2/KMS test in the ALARM chroot; rotate-spin with the cross gcc)
 for t in rotate-gles-test rotate-spin; do
-  [[ -f "$OUT/rotate-gles-test/$t" ]] && sudo install -D -m755 "$OUT/rotate-gles-test/$t" "$R/usr/lib/rotate/$t" || say "WARNING: $OUT/rotate-gles-test/$t missing; the self-test will SKIP that part"
+  # if/else, not `A && B || C`: a failing install must stop the stage, not be reported as "missing"
+  if [[ -f "$OUT/rotate-gles-test/$t" ]]; then sudo install -D -m755 "$OUT/rotate-gles-test/$t" "$R/usr/lib/rotate/$t"
+  else say "WARNING: $OUT/rotate-gles-test/$t missing; the self-test will SKIP that part"; fi
 done
 sudo install -m644 "$RD/packages.list" "$R/root/packages.list"
 # PortMaster: pinned release zip (sha256 in pins.env), unpacked as root into /opt/rotate/portmaster/PortMaster
 PMZ="$CACHE/PortMaster-$PORTMASTER_VERSION.zip"
-[[ -f "$PMZ" ]] || curl -sfL -o "$PMZ" "$PORTMASTER_URL" || die "PortMaster download failed"
-[[ "$(sha256sum "$PMZ" | cut -d' ' -f1)" == "$PORTMASTER_SHA256" ]] || die "PortMaster sha256 mismatch"
+if [[ ! -f "$PMZ" ]]; then   # download to .part so an interrupted fetch never lands in the cache
+  curl -sfL --proto '=https' --proto-redir '=https' -o "$PMZ.part" "$PORTMASTER_URL" || die "PortMaster download failed"
+  mv -f "$PMZ.part" "$PMZ"
+fi
+[[ "$(sha256sum "$PMZ" | cut -d' ' -f1)" == "$PORTMASTER_SHA256" ]] || { rm -f "$PMZ"; die "PortMaster sha256 mismatch (cached zip removed)"; }
 sudo install -d -m755 "$R/opt/rotate/portmaster"
 sudo bsdtar -xf "$PMZ" --no-same-owner -C "$R/opt/rotate/portmaster"
 sudo chown -R 0:0 "$R/opt/rotate/portmaster"
@@ -46,7 +52,7 @@ sudo install -d -m755 "$R/usr/lib/libretro" "$R/opt/rotate/pgo"
 [[ -f "$OUT/melonds/melondsds_libretro.so" ]] && sudo install -m755 "$OUT/melonds/melondsds_libretro.so" "$R/usr/lib/libretro/"
 if [[ -f "$OUT/melonds/melondsds_libretro.pgo.so" ]]; then
   sudo install -m755 "$OUT/melonds/melondsds_libretro.pgo.so" "$R/opt/rotate/pgo/"
-  ${CROSS}gcc -O2 -Wall "$B/tools/dsbench.c" -ldl -o "$WORK/dsbench"   # MIT, plorpOS tools/dsbench.c; single file, dynamic
+  "${CROSS}gcc" -O2 -Wall "$B/tools/dsbench.c" -ldl -o "$WORK/dsbench"   # MIT, plorpOS tools/dsbench.c; single file, dynamic
   sudo install -m755 "$WORK/dsbench" "$R/opt/rotate/pgo/dsbench"
 fi
 say "chroot setup (pacman -Syu etc.; needs network)"
@@ -59,6 +65,8 @@ if sudo find "$R" -name 'agdsp.bin' -o -name 'wcnmodem.bin' -o -name 'pm_sys.bin
 say "packing"
 sudo bsdtar --xattrs --acls -cpf - --numeric-owner -C "$R" . | zstd -T0 -3 -q -f -o "$OUT/rootfs/rootfs.tar.zst"
 sudo du -sm "$R" | awk '{print "rootfs unpacked MiB:",$1}' >&2
+# packages.txt is written by the build user on purpose (out/ is user-owned); only pacman needs root
+# shellcheck disable=SC2024
 sudo chroot "$R" /usr/bin/pacman -Q 2>/dev/null | sort > "$OUT/rootfs/packages.txt" || sudo systemd-nspawn -q --register=no -D "$R" /usr/bin/pacman -Q > "$OUT/rootfs/packages.txt"
 ( cd "$OUT/rootfs" && sha256sum rootfs.tar.zst packages.txt | tee SHA256SUMS )
 stage_end

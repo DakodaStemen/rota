@@ -21,7 +21,7 @@ import struct,sys
 d=open(sys.argv[1],'rb').read(); w,h=struct.unpack('>II',d[16:24]); print("screendump size %dx%d"%(w,h))
 sys.exit(0 if (w,h)==(720,720) else 1)
 PY
-BANNER=""; for i in $(seq 1 30); do BANNER=$(timeout 5 bash -c "head -c 40 < /dev/tcp/127.0.0.1/$PORT" 2>/dev/null | head -1 | tr -d '\r'); case $BANNER in SSH-*) break;; esac; sleep 2; done
+BANNER=""; for _ in $(seq 1 30); do BANNER=$(timeout 5 bash -c "head -c 40 < /dev/tcp/127.0.0.1/$PORT" 2>/dev/null | head -1 | tr -d '\r'); case $BANNER in SSH-*) break;; esac; sleep 2; done
 if [[ $BANNER == SSH-* ]]; then echo "PASS ssh banner on 127.0.0.1:$PORT: $BANNER"; else echo "FAIL ssh banner"; rc=1; fi
 [ "$(stat -c '%s %Y' "$RAW")" = "$RAW_STAT0" ] && echo "PASS raw image size/mtime unchanged" || { echo "FAIL raw image modified"; rc=1; }
 echo "total_seconds=$(( $(date +%s) - T0 ))"

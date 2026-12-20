@@ -4,6 +4,7 @@
 # only what the QEMU aarch64 "virt" machine needs (virtio-pci/blk/net/gpu, generic PCIe host, PL011, PL031).
 # Used by qemu/run-vm.sh -k rotate. Separate work dirs (work/kernel-virt-*) so it never disturbs the device kernel build.
 # Output: out/kernel-virt/{Image,config,release,SHA256SUMS}   (no dtb: QEMU generates it; no modules: all built in)
+# shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 setup_ccache
 SRC="$ROOT/upstream/linux-mainline-sprd"

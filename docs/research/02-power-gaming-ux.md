@@ -1,7 +1,7 @@
 # Phase 1 research 02: power, gaming, UX, Waydroid
 
 Accessed 2026-10-31. Researcher: `research` profile. Local reads are from fresh `--depth 1` clones in
-`~/.hermes/profiles/research/cache/scratch/r/` (not the `upstream/` dir) at these commits:
+a scratch directory (not the `upstream/` dir) at these commits:
 base618 `a1a1801` (2026-10-26), plorpOS `f555b88` (2026-10-30), MIROKI `ff83b88` (2026-10-27),
 GammaOSNext README (2026-10-03). Kernel DT read from `thwonp/linux-mainline-sprd` branch `rotate-fixes` via the GitHub API.
 Paths below are repo-relative; `L<n>` is a line number (lines in `platform_rotate.c` above L1700 and in the build scripts are approximate, +/- 5; grep the quoted function name). Nothing here was run on hardware (no hardware attached). "Source states" = read, not measured by me.
@@ -158,7 +158,7 @@ Licensing is per file (`NOTICE`): MIT default (TortOS by Eric Reinsmidt + Thwonp
 - License: Apache-2.0 (`LICENSE`). Repo contains README, images, `FixOTA.7z`, `MAGISK_ES-DE_fix.zip`; **no source for the Rotate slide/swivel handling or governor tables** (repo tree listing 2026-10-31). Cannot cite code for either.
 - README Performance section (L53-L60): three profiles. **Max Performance** (highest draw), **Normal Performance** (dynamic scaling), **Power Save** (lower frequencies). Quick-settings tiles for them. **Deep Sleep Mode** (cgroup freeze of background apps). No frequency numbers published. T618 governor/frequency tables from GammaOS: **not found**.
 - GammaOS Nano v1.4.1 for Rotate release notes (release `v1.4.1-ANBERNICRGROTATE`, dated 13 Aug 2026): "DRM-direct rendering straight to the panel, early-boot audio engine, native power and sleep management, and direct control of the panel and the slide sensor"; Linux support moved to beebono's `distribution` releases (ROCKNIX-T618 fork). The notes say nothing about swivel-triggered behaviors in detail. Wiki home (https://thegammasqueeze.github.io/GammaOSNano-WIKI) lists themes, controls cheat sheet, settings reference but I did not open the controls page; swivel UX specifics: UNVERIFIED.
-- The brief's list (rotate, sleep/wake, launch app, clock UI on slide-shut) is not confirmed by any file I could read. Take UX ideas from the mission brief, not from GammaOS.
+- The brief's list (rotate, sleep/wake, launch app, clock UI on slide-shut) is not confirmed by any file I could read. Take UX ideas from the project goals, not from GammaOS.
 - Release assets include `UnisocTools_RG_ROTATE.zip` (FDL files for spd_dump) per the release asset list.
 - Useful frequency source instead: the T618 OPP tables in thwonp `ums512.dtsi` (section 8).
 
@@ -175,7 +175,7 @@ Licensing is per file (`NOTICE`): MIT default (TortOS by Eric Reinsmidt + Thwonp
 - Docs for ALARM licensing: packages carry their own licenses; no redistribution issue for the tarball (unverified).
 
 ### 6.2 Mesa Panfrost on Mali-G52 (Bifrost v7)
-- Mesa docs table (P, https://docs.mesa3d.org/drivers/panfrost.html, accessed 2026-10-31): row "G31, G51, G52, G76 / Bifrost (v7)": OpenGL ES **3.1** with footnote "Mali-G52 OpenGL ES 3.1 submission", OpenGL 3.1, **Vulkan 1.3**, OpenCL 3.0. So GLES 3.1 conformance is a submission footnote (the mission's "conformant" is supported to that extent); the Vulkan 1.3 cell carries no conformance footnote.
+- Mesa docs table (P, https://docs.mesa3d.org/drivers/panfrost.html, accessed 2026-10-31): row "G31, G51, G52, G76 / Bifrost (v7)": OpenGL ES **3.1** with footnote "Mali-G52 OpenGL ES 3.1 submission", OpenGL 3.1, **Vulkan 1.3**, OpenCL 3.0. So GLES 3.1 conformance is a submission footnote (the "conformant" claim is supported to that extent); the Vulkan 1.3 cell carries no conformance footnote.
 - PanVK: "On GPUs where PanVK support is experimental, the driver refuses to load by default. `PAN_I_WANT_A_BROKEN_VULKAN_DRIVER=1` enables it." The page does not say per row which GPUs are experimental, so G52 PanVK being experimental is UNVERIFIED but the only G52 Vulkan work I found elsewhere is alpha-stage (below). Plan GLES 3.1 only for gaming.
 - Related Vulkan work: `LukeValen/panvk-mali-g52` v0.0.1-alpha runs PanVK on Mali-G52 MC2 through proprietary `mali_kbase` on Android/Termux, without a DRM render node. Not applicable to a Panfrost kernel. (S, https://github.com/LukeValen/panvk-mali-g52)
 - Distribution: Arch's PKGBUILD builds `vulkan-drivers=...panfrost...` and `gallium-drivers=all` (checked in the x86_64 Arch PKGBUILD, `pkgver=26.2.6`: https://gitlab.archlinux.org/archlinux/packaging/packages/mesa/-/raw/main/PKGBUILD); ALARM builds from the same PKGBUILD (UNVERIFIED, I only confirmed the version on the ALARM mirror).
@@ -279,7 +279,7 @@ Also useful:
 
 ## 10. Open questions
 
-- **Q1** Does CPU frequency scaling actually change clocks on `rotate-fixes`? DT comment says no (fixed 1536/1228.8 MHz), beebono says yes. Needs a device test: pin a busy loop, read the PMU cycle counter at each `scaling_setspeed`. Until then, "performance profiles" may only be idle-injection and governor settings. **Device step for Dakoda:** none yet; an SD image test script will ask for it in Phase 4.
+- **Q1** Does CPU frequency scaling actually change clocks on `rotate-fixes`? DT comment says no (fixed 1536/1228.8 MHz), beebono says yes. Needs a device test: pin a busy loop, read the PMU cycle counter at each `scaling_setspeed`. Until then, "performance profiles" may only be idle-injection and governor settings. **Device step:** none yet; an SD image test script will ask for it in Phase 4.
 - **Q2** Screen-on idle and gaming current draw: not in any source. Need device measurement via `sc27xx-fgu` `charge_now`/`current_now` (does `current_now` exist? `hardware.md` L16 says `charge_now` is the usable meter).
 - **Q3** Why does plorpOS use sway rather than bare KMS? The commit history says sway is chosen for Xwayland (X11 ports) and window hand-off between launcher and game. For Rotate OS, can RetroArch KMS + a small own launcher avoid it, with Xwayland only for ports?
 - **Q4** Rotation without a compositor: DRM plane rotation on the sprd DPU driver, RetroArch `video_rotation`, or fbcon rotation. Not researched in a citable source.
