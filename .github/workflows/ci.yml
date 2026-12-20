@@ -73,4 +73,14 @@ jobs:
       # excluded on shared runners and stays in the local gate (qemu/ci.sh). uinput_e2e skips
       # itself (exit 77) when /dev/uinput is not writable.
       - name: ctest
-        run: ctest --test-dir "$RUNNER_TEMP/fe" --output-on-failure --timeout 120 -E '^idle_cpu$'
+        run: |
+          # Output goes to a file, not a pipe, so a leaked child cannot keep the step open; the whole
+          # run is bounded by timeout(1) and the log and process table are always printed.
+          set +e
+          timeout -k 10 600 ctest --test-dir "$RUNNER_TEMP/fe" -V --timeout 120 -E '^idle_cpu$' \
+            >"$RUNNER_TEMP/ctest.log" 2>&1 </dev/null
+          rc=$?
+          tail -n 150 "$RUNNER_TEMP/ctest.log"
+          echo "ctest exit code: $rc"
+          ps -eo pid,ppid,etime,stat,args | grep -E 'rotate|test_|ctest|sudo' | grep -v grep || true
+          exit "$rc"
