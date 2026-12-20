@@ -73,4 +73,4 @@ jobs:
       # excluded on shared runners and stays in the local gate (qemu/ci.sh). uinput_e2e skips
       # itself (exit 77) when /dev/uinput is not writable.
       - name: ctest
-        run: ctest --test-dir "$RUNNER_TEMP/fe" --output-on-failure -E '^idle_cpu$'
+        run: ctest --test-dir "$RUNNER_TEMP/fe" --output-on-failure --timeout 120 -E '^idle_cpu$'

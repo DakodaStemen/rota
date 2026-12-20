@@ -68,7 +68,7 @@ if(ROTATE_BUILD_TESTS AND NOT CMAKE_CROSSCOMPILING)
     ROTATE_SCRIPTS_DIR="${CMAKE_CURRENT_SOURCE_DIR}/scripts"
     ROTATE_SWIVELD_BIN="$<TARGET_FILE:rotate-swiveld>")
   add_test(NAME uinput_e2e COMMAND ${T}/run_uinput.sh $<TARGET_FILE:test_uinput>)
-  set_tests_properties(uinput_e2e PROPERTIES SKIP_RETURN_CODE 77)
+  set_tests_properties(uinput_e2e PROPERTIES SKIP_RETURN_CODE 77 TIMEOUT 90)
 
   add_test(NAME screenshots COMMAND rotate-shots --out ${CMAKE_CURRENT_SOURCE_DIR}/artifacts)
   set_tests_properties(screenshots PROPERTIES ENVIRONMENT "SDL_VIDEODRIVER=dummy")
