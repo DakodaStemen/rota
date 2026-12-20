@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Stage spl: thwonp/ums512_spl (plorpos-cm4 branch, pinned; = crackerjacques armbian + cm4_sec() skipped) -> 4 MiB DHTB 'open' image.
-# Output: out/spl/spl_a_open.img  (flashed ONCE to eMMC boot0 by Dakoda; never part of the SD image)
+# Output: out/spl/spl_a_open.img  (flashed ONCE to eMMC boot0 by the user; never part of the SD image)
 # shellcheck source=../lib/common.sh
 . "$(dirname "$0")/../lib/common.sh"
 SRC_GIT="$ROOT/upstream/ums512_spl"

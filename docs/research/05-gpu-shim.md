@@ -1,9 +1,8 @@
 # Phase 1 research 05: GPU shader cost on Mali-G52 via Mesa drm-shim
 
-Accessed 2026-10-31. Author: `writer` profile from the on-disk results of a prior agent run (results dir
-`build/work/gpu-shim/results/`, files dated 2026-10-31 13:51-14:08). **Nothing here ran on a G52.** The real Panfrost
+Accessed 2026-10-31. Results are from a local run on 2026-10-31 (raw output not committed). **Nothing here ran on a G52.** The real Panfrost
 userspace driver and the real Bifrost compiler produced these numbers on an x86 host; no GPU executed any shader.
-Mesa was not rebuilt for this document; the aggregation scripts are in `build/work/gpu-shim/report/`.
+Mesa was not rebuilt for this document; the harness and aggregation scripts were local scratch and are not committed.
 
 ```text
  shader source ──► Mesa 26.2.6 Panfrost (GLES 3.1) ──► Bifrost compiler ──► per-shader stats
@@ -25,7 +24,7 @@ Mesa was not rebuilt for this document; the aggregation scripts are in `build/wo
 
 ### 1.1 Environment
 
-"Task log" below is the prior agent's transcript, `~/.hermes/cache/delegation/live/deleg_57b2e90f/task-1.log` (outside the repo).
+Where a "Task log" is cited below, it refers to the local run transcript, which is not part of this repository.
 
 | Item | Value | Source |
 |---|---|---|
@@ -388,8 +387,3 @@ Order of preference inside a row is by increasing GPU cost, not by looks.
 
 | File | Role |
 |---|---|
-| `build/work/gpu-shim/results/*.jsonl, *.json, vulkaninfo-full.txt` | raw results (input to this doc) |
-| `build/work/gpu-shim/harness/{env.sh,env-control.sh,run_all.sh,corpus.py,shprobe.c}` | the harness (written by the prior run) |
-| `build/work/gpu-shim/report/analyze.py` | aggregation; writes `report/summary.json` |
-| `build/work/gpu-shim/report/build_doc.py` | renders this document from `summary.json` and the results |
-| `build/work/gpu-shim/report/summary.json` | derived summary used for every number above |

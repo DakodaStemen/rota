@@ -120,7 +120,7 @@ byte: read back from the file at 1 MiB, `check-dhtb.py` passes. `fsck.vfat -n` a
 `extlinux/extlinux.conf` (`kernel /Image`, `append root=PARTUUID=… rootwait rw console=tty0 loglevel=1 log_buf_len=8M net.ifnames=0`).
 `systemd-analyze verify` of the three rotate units only printed warnings about newer-systemd keys in stock units (host systemd is older).
 
-## Flashing (for Dakoda; not performed)
+## Flashing (not performed by the build)
 1. SPL (once, eMMC boot area): `out/image/rotate-os.spl.img` — follow the Armbian sequence in `docs/research/01-boot-kernel.md` section 3 (back up `splloader` first, write `splloader`, cold power cycle, then `splloader_bak`). Needs the vendor FDL files; which physical button enters `1782:4d00` is unresolved (Armbian vs beebono disagree).
 2. SD: write `out/image/rotate-os.img` to a card (≥ 6 GiB) with a tool you trust, e.g. `sudo dd if=rotate-os.img of=/dev/sdX bs=4M conv=fsync status=progress` after confirming the device node. First boot powers itself off after extracting firmware; power on again.
 
@@ -180,7 +180,7 @@ built with MIROKI's flag list (as a reference) would remove most of that; not do
   same chroot compiler does the `-fprofile-use` pass. Compile+link 781 s at `-j16` (host: 16 cores); whole stage 1225 s including chroot creation (cached in `work/melonds-chroot`) and a 125 s configure.
 - `./build.sh melonds` -> `out/melonds/melondsds_libretro.pgo.so` (`-fprofile-generate -fprofile-update=atomic`). Checked: aarch64 ELF, 15 `gcov` symbols, 20 CRC32 instructions (plorpOS patch active),
   no undefined unversioned symbols, needs `GLIBC_2.43` (matches the ALARM rootfs, NOT Debian), and it `dlopen`s and initialises under qemu-user via `dsbench` (it then rejects a dummy ROM; no real ROM was available, so no frame was emulated and no `.gcda` was produced here).
-- **Device step (for Dakoda):** on the RG Rotate run `/usr/lib/rotate/ds-pgo-train.sh /roms/nds/<your .nds files>` (plorpOS trained on Pokemon Pearl, Metroid Prime Hunters, Advance Wars; ~6 min).
+- **Device step (needs the device):** on the RG Rotate run `/usr/lib/rotate/ds-pgo-train.sh /roms/nds/<your .nds files>` (plorpOS trained on Pokemon Pearl, Metroid Prime Hunters, Advance Wars; ~6 min).
   It leaves `/var/lib/rotate/pgo-profile/build/out/build/**.gcda`. Then on the host:
   `tar czf melonds-profile.tgz -C <that dir> . && MELONDS_PROFILE=melonds-profile.tgz build/build.sh melonds-pgo rootfs image` -> `out/melonds/melondsds_libretro.so` installed as the live core;
   then set `core = melondsds` for `[system.nds]`. `melonds-pgo` fails fast without `MELONDS_PROFILE`. The `-fprofile-use` pass is UNRUN (no profile exists).

@@ -84,7 +84,7 @@ Pre-req: the Phase-3 baseline: record idle SD-boot current with the screen at th
 8. **Shutdown and power** – exit via the frontend path (C.3). Pass: no waydroid/lxc/cage processes, `waydroid0` gone, `lxc-info` STOPPED, GPU runtime-suspended (`cat /sys/class/devfreq/*gpu*/cur_freq` back to lowest / `power/runtime_status`=suspended; UNVERIFIED path), idle current within **±3 %** of I0 after 2 min settle, and a successful `echo mem` suspend/resume cycle (the container must not block suspend).
 9. **Soak** – 30 min app + exit + repeat 3×; no memory leak (`free -m` returns to baseline ±50 MB), no thermal trip (see 03-cpufreq).
 
-Each step: one device-side instruction for Dakoda: "SD-boot, `sudo /opt/rotate/waydroid-test.sh N`, copy `/var/log/waydroid-test-N.txt`" (script to be written in the build phase; not created now).
+Each step: one device-side instruction: "SD-boot, `sudo /opt/rotate/waydroid-test.sh N`, copy `/var/log/waydroid-test-N.txt`" (script to be written in the build phase; not created now).
 
 ## F. Known blockers and reports (Panfrost / Mali-G52)
 
@@ -112,4 +112,4 @@ Absence of results is not proof; the search index may miss forum/Telegram/Matrix
 ## H. Decision
 
 - Keep Waydroid as a **gated experiment**: first kernel gaps A, then Panfrost shader gate (B/E2). If E2 fails, do not continue to E3+ (software rendering is not worth the storage/battery cost for a games-first device).
-- Hand-offs: kernel config deltas → `build` lane for a test config; frontend launch/exit scripts → Phase 5 frontend; device runs → Dakoda.
+- Hand-offs: kernel config deltas → `build` lane for a test config; frontend launch/exit scripts → Phase 5 frontend; device runs → device owner.

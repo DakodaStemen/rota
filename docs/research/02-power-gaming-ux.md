@@ -1,7 +1,7 @@
 # Phase 1 research 02: power, gaming, UX, Waydroid
 
 Accessed 2026-10-31. Researcher: `research` profile. Local reads are from fresh `--depth 1` clones in
-`~/.hermes/profiles/research/cache/scratch/r/` (not the `upstream/` dir) at these commits:
+a scratch directory (not the `upstream/` dir) at these commits:
 base618 `a1a1801` (2026-10-26), plorpOS `f555b88` (2026-10-30), MIROKI `ff83b88` (2026-10-27),
 GammaOSNext README (2026-10-03). Kernel DT read from `thwonp/linux-mainline-sprd` branch `rotate-fixes` via the GitHub API.
 Paths below are repo-relative; `L<n>` is a line number (lines in `platform_rotate.c` above L1700 and in the build scripts are approximate, +/- 5; grep the quoted function name). Nothing here was run on hardware (no hardware attached). "Source states" = read, not measured by me.
