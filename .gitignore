@@ -13,3 +13,5 @@ frontend/build*/
 frontend/sysroot*/
 __pycache__/
 *.pyc
+qemu/guest/rotate-swivel
+qemu/guest/rotate-binder-add
