@@ -13,7 +13,6 @@ export PATH="$HOME/.local/bin:$PATH"
 HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); A=$HERE/artifacts; mkdir -p "$A"
 [ -n "${CI_SKIP:-}" ] && { echo "ci.sh: CI_SKIP set, skipping"; exit 0; }
 STEPS=${CI_STEPS:-"build kvirt ctest smoke rotate selftest"}
-export HERMES_KANBAN_HOME; export HERMES_KANBAN_DB=$HERMES_KANBAN_HOME/kanban.db
 declare -A R S N; ORDER=(); rc=0
 step() { # id title cmd...
   local id=$1 title=$2; shift 2; ORDER+=("$id"); local log=$A/ci-$id.log t0; t0=$(date +%s)

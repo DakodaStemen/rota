@@ -1,0 +1,10 @@
+The patches in this directory (melonds-plorpos.patch, melondsds-plorpos.patch) come from
+thwonp/plorpOS, https://github.com/thwonp/plorpOS (MIT). The patch files are kept byte-for-byte
+as exported and carry no license header of their own; their author line reads "plorpOS".
+
+  Copyright (c) 2026 Eric Reinsmidt
+  Copyright (c) 2026 Thwonp
+
+Full permission notice: LICENSES/plorpOS-MIT.txt (copied from the upstream LICENSE file).
+The melonDS and melonDS DS cores these patches apply to are separate upstream projects under
+GPL-3.0; see upstream https://github.com/melonDS-emu/melonDS and the melonDS DS libretro core.

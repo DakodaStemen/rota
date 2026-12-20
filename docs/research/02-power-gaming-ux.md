@@ -279,7 +279,7 @@ Also useful:
 
 ## 10. Open questions
 
-- **Q1** Does CPU frequency scaling actually change clocks on `rotate-fixes`? DT comment says no (fixed 1536/1228.8 MHz), beebono says yes. Needs a device test: pin a busy loop, read the PMU cycle counter at each `scaling_setspeed`. Until then, "performance profiles" may only be idle-injection and governor settings. **Device step for Dakoda:** none yet; an SD image test script will ask for it in Phase 4.
+- **Q1** Does CPU frequency scaling actually change clocks on `rotate-fixes`? DT comment says no (fixed 1536/1228.8 MHz), beebono says yes. Needs a device test: pin a busy loop, read the PMU cycle counter at each `scaling_setspeed`. Until then, "performance profiles" may only be idle-injection and governor settings. **Device step:** none yet; an SD image test script will ask for it in Phase 4.
 - **Q2** Screen-on idle and gaming current draw: not in any source. Need device measurement via `sc27xx-fgu` `charge_now`/`current_now` (does `current_now` exist? `hardware.md` L16 says `charge_now` is the usable meter).
 - **Q3** Why does plorpOS use sway rather than bare KMS? The commit history says sway is chosen for Xwayland (X11 ports) and window hand-off between launcher and game. For Rotate OS, can RetroArch KMS + a small own launcher avoid it, with Xwayland only for ports?
 - **Q4** Rotation without a compositor: DRM plane rotation on the sprd DPU driver, RetroArch `video_rotation`, or fbcon rotation. Not researched in a citable source.

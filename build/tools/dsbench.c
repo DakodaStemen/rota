@@ -1,4 +1,8 @@
 /* SPDX-License-Identifier: MIT */
+/* Copied from thwonp/plorpOS (https://github.com/thwonp/plorpOS), MIT.
+ * Copyright (c) 2026 Eric Reinsmidt
+ * Copyright (c) 2026 Thwonp
+ * Permission notice: LICENSES/plorpOS-MIT.txt (full text, applies to this file). */
 /* dsbench CORE ROM WARMUP FRAMES SHOT.ppm [key=value ...] - a libretro core run
  * unthrottled on the device, outside Diatom: per-frame retro_run percentiles,
  * scripted input, core options from the command line, a PPM of the last frame.

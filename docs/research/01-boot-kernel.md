@@ -1,6 +1,6 @@
 # Phase 1 research 01: boot chain and kernel (Anbernic RG Rotate, UMS512/T618)
 
-Access date: 2026-10-31. Method: GitHub REST API via `gh` (metadata, trees, file contents) and one treeless `git clone --bare` of `thwonp/linux-mainline-sprd` (branch `rotate-fixes`) for commit lists. No hardware touched, nothing flashed, `spd_dump` not run. Scratch copies live in `~/.hermes/profiles/research/cache/scratch/r1/` (not durable).
+Access date: 2026-10-31. Method: GitHub REST API via `gh` (metadata, trees, file contents) and one treeless `git clone --bare` of `thwonp/linux-mainline-sprd` (branch `rotate-fixes`) for commit lists. No hardware touched, nothing flashed, `spd_dump` not run.
 
 Source kinds: **P** = primary (upstream repo file/metadata), **S** = secondary (PR text, README prose by the same authors). "UNVERIFIED" = not confirmed from a source or by running something.
 
@@ -64,7 +64,7 @@ Source: Armbian [README.flash-bootloader-first.txt](https://github.com/armbian/b
 - BootROM USB id: `1782:4d00`. `514c:8850` is a different mode and will not work (Armbian README).
 - FDL files: `fdl1-dl.bin` loaded at `0x5500`, `fdl2-dl.bin` at `0x9efffe00`. They are vendor-PAC files, not shipped by Armbian. MIROKI commits copies at [tools/fdl1-dl.bin](https://github.com/beebono/MIROKI/tree/main/tools) and `fdl2-dl.bin` (P; redistribution licence UNVERIFIED). Mission doc names GammaOSNext UnisocBypass as another source; not read in this task, UNVERIFIED.
 - Armbian's exact sequence: back up both slots (`r splloader 0 0x400000 stock_boot0.bak`, same for `splloader_bak`), write `splloader` first, **cold** power cycle and confirm boot, then write `splloader_bak`. From a running Linux/Android instead: `dd` to `/dev/mmcblkNboot0` after `echo 0 > /sys/block/mmcblkNboot0/force_ro`.
-- DISCREPANCY on entering download mode: Armbian README says hold the small tact switch on the mainboard, **not** Home; beebono README says hold the Home/Back combo button while plugging USB. Needs one physical confirmation by Dakoda. UNVERIFIED which is right for this unit.
+- DISCREPANCY on entering download mode: Armbian README says hold the small tact switch on the mainboard, **not** Home; beebono README says hold the Home/Back combo button while plugging USB. Needs one physical confirmation by the owner. UNVERIFIED which is right for this unit.
 - Pre-flash integrity check Armbian provides: `d[0:4]==b"DHTB"`, length 4 MiB, SHA256 of `d[0x200:0x200+size]` equals header bytes 8..0x28, `size` at 0x30. Run this on the built image on the host before anyone flashes (safe, host-only).
 - Recovery claim: BootROM is mask ROM, so a bad SPL is recoverable over USB (Armbian README, S; consistent with beebono README "Recovery"). Do not rely on boot0→boot1 fallback.
 

@@ -53,7 +53,9 @@ export MESA_SHADER_CACHE_DISABLE=true               # else repeat runs hit the d
 `corpus.py` adds `BIFROST_MESA_DEBUG=shaderdb`, which makes the compiler print one
 `MESA_SHADER_<STAGE> shader: N instrs, N tuples, N clauses, X cycles, ...` line per compiled stage.
 
-### 1.3 Re-run
+### 1.3 Re-run (historical; not reproducible from this checkout)
+
+> The `report/` scripts named below (`analyze.py`, `build_doc.py`) and the `build/work/gpu-shim` tree were deleted and are not in this repository. This section records how the numbers were originally produced.
 
 ```sh
 cd build/work/gpu-shim

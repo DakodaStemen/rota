@@ -47,10 +47,10 @@ regular file via a loop device, never a real block device.
 ## Writing an SD card
 
 ```sh
-sudo build/flash-sd.sh /dev/sdX   # checks SHA256SUMS, asks for confirmation
+sudo build/flash-sd.sh /dev/sdX   # asks for confirmation
 ```
 
-Check the device node twice. The one-time SPL write to eMMC is separate and described in `docs/DEVICE-STEPS.md`.
+`flash-sd.sh` verifies the image against `SHA256SUMS` when that file sits next to the image and lists it. If the manifest or the entry is missing it only prints a warning and still continues, so confirm the checksum yourself. Check the device node twice. The one-time SPL write to eMMC is separate and described in `docs/DEVICE-STEPS.md`.
 
 ## Testing
 
@@ -67,10 +67,15 @@ GitHub Actions runs only syntax checks, ShellCheck and the frontend tests; the i
 The original code and scripts in this repository are MIT-licensed (see [LICENSE](LICENSE)); several files already carry
 `SPDX-License-Identifier: MIT`. Third-party material keeps its own license:
 
-- `build/patches/kernel/`, `build/patches/uboot/`, `build/patches/spl/` and `build/ref/` are modifications to Linux, U-Boot and
-  the SPL and stay GPL-2.0 (as marked per file).
-- `build/patches/melonds/` and `build/tools/dsbench.c` come from thwonp/plorpOS (MIT; the melonDS core itself is GPL-3.0).
-- `frontend/assets/fonts/` is DejaVu (see `frontend/assets/fonts/LICENSE-DejaVu.txt`).
-- Files adapted from thwonp/base618 (MIT) are listed in `build/rootfs/NOTICE-base618.txt`.
+Licensing is by path. Files are not all individually marked; the table below is the authority.
+
+| Path | License | Provenance / text |
+| --- | --- | --- |
+| Original code, scripts, docs (default) | MIT | `LICENSE` (Dakoda Stemen) |
+| `build/tools/dsbench.c` | MIT | copied from thwonp/plorpOS; notice in the file header; `LICENSES/plorpOS-MIT.txt` |
+| `build/patches/melonds/` | MIT for the plorpOS changes (melonDS itself is GPL-3.0) | thwonp/plorpOS; `build/patches/melonds/NOTICE`; `LICENSES/plorpOS-MIT.txt` |
+| `build/rootfs/` base618-derived scripts | MIT | thwonp/base618; `build/rootfs/NOTICE-base618.txt`; `LICENSES/base618-MIT.txt` |
+| `build/patches/kernel/`, `build/patches/uboot/`, `build/patches/spl/`, `build/ref/` | GPL-2.0 (changes to Linux, U-Boot, SPL) | `LICENSES/GPL-2.0.txt` (copied from torvalds/linux `LICENSES/preferred/GPL-2.0`); these files carry no per-file SPDX marking |
+| `frontend/assets/fonts/` | DejaVu | `frontend/assets/fonts/LICENSE-DejaVu.txt` |
 
 Built images contain GPL software (kernel, U-Boot, Arch Linux ARM packages); distributing an image carries those obligations.
