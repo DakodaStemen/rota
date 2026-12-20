@@ -136,7 +136,12 @@ int main() {
   client.stop();
   kill(dpid, SIGTERM);
   int st = 0;
-  waitpid(dpid, &st, 0);
+  bool reaped = wait_until([&] { return waitpid(dpid, &st, WNOHANG) == dpid; }, 5000);
+  if (!reaped) {  // daemon ignored SIGTERM: fail loudly instead of blocking forever
+    kill(dpid, SIGKILL);
+    waitpid(dpid, &st, 0);
+  }
+  CHECK(reaped);
   CHECK(WIFEXITED(st) && WEXITSTATUS(st) == 0);
   struct stat sb;
   CHECK(stat((t / "sw.sock").c_str(), &sb) != 0);  // socket cleaned up
