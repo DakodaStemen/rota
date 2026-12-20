@@ -64,10 +64,13 @@ GitHub Actions runs only syntax checks, ShellCheck and the frontend tests; the i
 
 ## License
 
-The original code and scripts in this repository are MIT-licensed (see [LICENSE](LICENSE)); several files already carry
-`SPDX-License-Identifier: MIT`. Third-party material keeps its own license:
+The original code and scripts in this repository are MIT-licensed (see [LICENSE](LICENSE)); several files carry a
+per-file `SPDX-License-Identifier: MIT` marker. Third-party material keeps its own license:
 
-Licensing is by path. Files are not all individually marked; the table below is the authority.
+Licensing is by path; the table below is the authority. Only some files carry a per-file `SPDX-License-Identifier`
+marker (for example `build/ref/sprd-ums512.conf`, which is `GPL-2.0`, and several of the original scripts, which are
+`MIT`). The patch files under `build/patches/` and the Armbian board file `build/ref/anbernic-rg-rotate.csc` carry none,
+so their license comes from this table.
 
 | Path | License | Provenance / text |
 | --- | --- | --- |
@@ -75,7 +78,8 @@ Licensing is by path. Files are not all individually marked; the table below is 
 | `build/tools/dsbench.c` | MIT | copied from thwonp/plorpOS; notice in the file header; `LICENSES/plorpOS-MIT.txt` |
 | `build/patches/melonds/` | MIT for the plorpOS changes (melonDS itself is GPL-3.0) | thwonp/plorpOS; `build/patches/melonds/NOTICE`; `LICENSES/plorpOS-MIT.txt` |
 | `build/rootfs/` base618-derived scripts | MIT | thwonp/base618; `build/rootfs/NOTICE-base618.txt`; `LICENSES/base618-MIT.txt` |
-| `build/patches/kernel/`, `build/patches/uboot/`, `build/patches/spl/`, `build/ref/` | GPL-2.0 (changes to Linux, U-Boot, SPL) | `LICENSES/GPL-2.0.txt` (copied from torvalds/linux `LICENSES/preferred/GPL-2.0`); these files carry no per-file SPDX marking |
+| `build/patches/kernel/`, `build/patches/uboot/`, `build/patches/spl/` | GPL-2.0 (changes to Linux, U-Boot, SPL) | `LICENSES/GPL-2.0.txt` (copied from torvalds/linux `LICENSES/preferred/GPL-2.0`); the patch files carry no per-file SPDX marking |
+| `build/ref/` | GPL-2.0 | Verbatim copies of Armbian Build Framework files (<https://github.com/armbian/build>: `config/sources/families/sprd-ums512.conf`, `config/boards/anbernic-rg-rotate.csc`), unmodified; `sprd-ums512.conf` carries `SPDX-License-Identifier: GPL-2.0` in its header (lines 2-7), the `.csc` file has no marker; `LICENSES/GPL-2.0.txt` |
 | `frontend/assets/fonts/` | DejaVu | `frontend/assets/fonts/LICENSE-DejaVu.txt` |
 
 Built images contain GPL software (kernel, U-Boot, Arch Linux ARM packages); distributing an image carries those obligations.
