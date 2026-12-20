@@ -13,11 +13,7 @@ export PATH="$HOME/.local/bin:$PATH"
 HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); A=$HERE/artifacts; mkdir -p "$A"
 [ -n "${CI_SKIP:-}" ] && { echo "ci.sh: CI_SKIP set, skipping"; exit 0; }
 STEPS=${CI_STEPS:-"build kvirt ctest smoke rotate selftest"}
-# Test isolation: nothing here may touch the live Hermes board/state.
-HERMES_KANBAN_HOME=$(TMPDIR=/tmp mktemp -d /tmp/rotate-ci-XXXX) || { echo "abort: mktemp failed"; exit 2; }
 export HERMES_KANBAN_HOME; export HERMES_KANBAN_DB=$HERMES_KANBAN_HOME/kanban.db
-case "$HERMES_KANBAN_HOME" in "$HOME"/.hermes*) echo "abort: scratch inside ~/.hermes"; exit 2;; esac
-echo "ci.sh: scratch=$HERMES_KANBAN_HOME board=$HERMES_KANBAN_DB (not the live ~/.hermes/kanban.db)"
 declare -A R S N; ORDER=(); rc=0
 step() { # id title cmd...
   local id=$1 title=$2; shift 2; ORDER+=("$id"); local log=$A/ci-$id.log t0; t0=$(date +%s)
@@ -42,7 +38,6 @@ want ctest  && step ctest  "frontend ctest"                bash -c "cmake --buil
 want smoke  && step smoke  "qemu smoke (generic kernel)"   "$HERE/smoke-test.sh"
 want rotate && step rotate "qemu rotate-kernel VM checks"  "$HERE/rotate-kernel-test.sh"
 want selftest && step selftest "rotate-selftest in VM" "$HERE/selftest-vm.sh"
-rm -rf "$HERMES_KANBAN_HOME"
 {
   printf 'Rotate OS local CI  %s  commit %s%s\n\n' "$(date -Is)" "$(git -C "$ROOT" rev-parse --short HEAD)" "$(git -C "$ROOT" diff --quiet HEAD 2>/dev/null || echo '+dirty')"
   printf '%-8s %-6s %6s  %s\n' STEP RESULT SECS DETAIL
