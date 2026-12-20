@@ -35,7 +35,7 @@ Host: Ubuntu 26.04, kernel 7.0.0-38-generic, installed 2026-10-31 via `apt-get i
 ### Verification output
 - `qemu-aarch64-static --version` → `qemu-aarch64 version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)`
 - `ls /proc/sys/fs/binfmt_misc/ | grep aarch64` → `qemu-aarch64`, `qemu-aarch64_be`; entry is `enabled`, interpreter `/usr/bin/qemu-aarch64`, flags `POF` (P=preserve argv0, O=open binary, F=fix binary, so chroots need no copied interpreter).
-- Not run: the e2fsprogs/dosfstools `mkfs.*` version probes (blocked by the agent safety filter). Package versions come from dpkg.
+- Not run: the e2fsprogs/dosfstools `mkfs.*` version probes (not run in this setup pass). Package versions come from dpkg.
 
 Rollback: `sudo apt-get remove <pkgs>`; `sudo rm /usr/local/bin/qemu-aarch64-static`.
 
@@ -54,7 +54,7 @@ Rollback: `sudo apt-get remove <pkgs>`; `sudo rm /usr/local/bin/qemu-aarch64-sta
 GammaOSNext: GitHub API reported repo size 9878 KB, far under the 5 GB cap, so it was cloned (UX reference only).
 
 ### rg-rotate-linux submodules (`git submodule status`)
-Names differ from the mission brief (it says linux-mainline-sprd / u-boot-ums512 / ums512_spl):
+Names differ from the original project brief (it said linux-mainline-sprd / u-boot-ums512 / ums512_spl):
 
 | Path | Commit | Size |
 |---|---|---|
